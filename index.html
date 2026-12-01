@@ -1503,8 +1503,8 @@
       });
       /* Links de checkout da Hotmart: trocar pelos reais */
       const CHECKOUT = {
-        anual: "https://pay.hotmart.com/M108749441P?off=viuui10y",
-        mensual: "https://pay.hotmart.com/M108749441P"
+        anual: "https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10",
+        mensual: "https://pay.hotmart.com/M108749441P?checkoutMode=10"
       };
       offerCta.addEventListener("click", () => {
         const url = CHECKOUT[selectedPlan];

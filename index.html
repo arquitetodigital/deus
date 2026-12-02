@@ -4,267 +4,188 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Evangelio de Hoy · Reto de Adviento</title>
-  <meta name="description" content="25 días para preparar tu corazón para la Navidad. El Salmo y el Evangelio de cada día, explicados en 2 minutos." />
+  <meta name="description" content="El Salmo y el Evangelio de cada día, explicados en 2 minutos. Reto de Adviento: 25 días para preparar tu corazón para la Navidad." />
   <meta property="og:title" content="Evangelio de Hoy · Reto de Adviento" />
-  <meta property="og:description" content="25 días para preparar tu corazón para la Navidad. El Salmo y el Evangelio de cada día, explicados en 2 minutos." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233E5A40'/%3E%3Cpath d='M16 6v20M10 13h12' stroke='%23F4EAD3' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <!-- Imágenes en assets/ y assets/cards/ -->
+  <meta property="og:description" content="El Salmo y el Evangelio de cada día, explicados en 2 minutos." />
+  <link rel="icon" href="assets/icono_app.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Yellowtail&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Yellowtail&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4415659575362588');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4415659575362588&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
   <style>
-  
-
     :root {
-      --bg: #F7F3E8;
-      --card: #FDFBF4;
-      --ink: #22313A;
-      --muted: #4A5A62;
-      --terracotta: #E2522B;
-      --terracotta-2: #C8401C;
-      --terracotta-text: #FFF8EC;
-      --olive: #2F5D3A;
-      --olive-text: #FBF5E6;
-      --gold: #E9C63B;
-      --gold-deep: #B5872B;
-      --border: #E8DDCA;
-      --secondary: #EFE6D5;
-      --ceu: #7EBDB9;
-      --ceu-meio: #B8DED7;
-      --tile: 104px;
-      --gap: 12px;
-      --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
-      --font-script: "Yellowtail", cursive;
-      --caixa: "Fredoka", "Hanken Grotesk", sans-serif;
+      --bg: #F7F3E8; --card: #FDFBF4; --ink: #22313A; --muted: #4A5A62; --terracotta: #E2522B; --terracotta-text: #FFF8EC;
+      --olive: #2F5D3A; --olive-text: #FBF5E6; --gold: #E9C63B; --gold-deep: #B5872B; --border: #E8DDCA; --secondary: #EFE6D5;
+      --font-sans: "Hanken Grotesk", system-ui, sans-serif; --font-script: "Yellowtail", cursive; --caixa: "Fredoka", "Hanken Grotesk", sans-serif;
       --font-serif: "Newsreader", Georgia, serif;
+      --tile: 104px; --gap: 12px;
     }
-    @media (min-width: 768px) {
-      :root { --tile: 132px; --gap: 14px; }
-    }
-    @media (min-width: 1100px) {
-      :root { --tile: 144px; --gap: 16px; }
-    }
-    *, *::before, *::after { box-sizing: border-box; }
+    @media (min-width: 768px) { :root { --tile: 132px; --gap: 14px; } }
+    * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; background-color: var(--bg); font-family: var(--font-sans); font-size: 17px; line-height: 1.6; color: var(--ink); background-image: radial-gradient(circle at 18% 8%, rgba(233, 185, 73, 0.07), transparent 44%), radial-gradient(circle at 86% 24%, rgba(226, 82, 43, 0.04), transparent 40%), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E"); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-    img { display: block; max-width: 100%; }
-    button { font-family: inherit; cursor: pointer; }
-    a { text-decoration: none; }
-    h1, h2, h3, p, ul, figure, blockquote { margin: 0; }
-    ul { padding: 0; list-style: none; }
-    .container { width: 100%; max-width: 520px; margin: 0 auto; }
-    .section { padding: 40px 20px; }
-    .text-center { text-align: center; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { max-width: 100%; display: block; }
     .script { font-family: var(--font-script); font-weight: 400; }
     .serif-italic { font-family: var(--font-serif); font-style: italic; }
-    .card-parchment { background: var(--card); border: 1px solid rgba(222, 207, 169, 0.85); border-radius: 20px; box-shadow: 0 12px 32px -18px rgba(34, 49, 58, 0.22); }
-    .cta-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; max-width: 340px; padding: 16px 28px; border: none; border-radius: 999px; background: var(--terracotta); color: var(--terracotta-text); font-size: 16px; font-weight: 600; letter-spacing: -0.01em; box-shadow: 0 10px 26px -10px rgba(226, 82, 43, 0.6); transition: transform 160ms ease, filter 160ms ease, box-shadow 160ms ease; }
-    .cta-btn:hover { filter: brightness(0.95); transform: translateY(-1px); box-shadow: 0 14px 30px -10px rgba(226, 82, 43, 0.65); }
-    .cta-btn:active { transform: translateY(0); }
-    .painting-warm { filter: sepia(0.14) saturate(0.92) contrast(0.97) brightness(1.01); }
-    .section-title { font-size: 26px; line-height: 1.25; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); text-align: center; }
-    /* 1 · HERO (FIEL À REFERÊNCIA HALLOW COM GRADIENTE SUAVE E ANIMAÇÃO DE BOLINHAS) */
-    .hero {
-      position: relative;
-      overflow: hidden;
-      text-align: center;
-      padding: 56px 0 46px;
-      background: linear-gradient(
-        180deg,
-        #7ebdb9 0%,
-        #8cc5c2 12%,
-        #9ecdc9 24%,
-        #b4d8d3 36%,
-        #cae4dd 50%,
-        #dbeee6 64%,
-        #e9f4ee 76%,
-        #f3f8f3 86%,
-        #f7f5ed 94%,
-        var(--bg) 100%
-      );
-    }
-    .neve {
-      position: absolute;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-    }
-    .estrelas {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      z-index: 2;
-      overflow: hidden;
-    }
-    .estrela {
-      position: absolute;
-      fill: var(--gold);
-      filter: drop-shadow(0 0 6px rgba(233, 198, 59, 0.75));
-      pointer-events: none;
-    }
-    .e1 { top: 22px; left: 12%; width: 26px; height: 26px; }
-    .e2 { top: 40px; right: 14%; width: 22px; height: 22px; }
-    .e3 { top: 106px; left: 22%; width: 16px; height: 16px; opacity: 0.88; }
+    .wrap { max-width: 520px; margin: 0 auto; padding: 0 22px; }
+    .center { text-align: center; }
 
-    .hero-txt {
+    /* HERO */
+    .hero { padding: 34px 0 10px; background: linear-gradient(180deg, #F3E6CB 0%, var(--bg) 100%); text-align: center; }
+    .app-icon { width: 74px; height: 74px; border-radius: 20px; margin: 0 auto 16px; box-shadow: 0 10px 24px -12px rgba(34,49,58,.5); }
+    .kicker { font-family: var(--caixa); font-weight: 600; letter-spacing: .14em; font-size: 14px; color: var(--terracotta); text-transform: uppercase; margin: 0 0 6px; }
+    h1 { font-family: var(--caixa); font-weight: 700; font-size: clamp(30px, 8.4vw, 40px); line-height: 1.12; margin: 0; }
+    h1 .script { display: block; color: var(--terracotta); font-size: 1.35em; line-height: 1; margin-top: 4px; }
+    .lead { margin: 12px auto 0; color: var(--muted); font-size: 18px; max-width: 420px; }
+    .cta { display: block; width: 100%; margin: 22px auto 0; padding: 18px 20px; border-radius: 999px; border: 0; background: var(--terracotta);
+      color: var(--terracotta-text); font: 700 17px/1.2 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; text-align: center;
+      box-shadow: 0 12px 24px -12px rgba(226,82,43,.75); cursor: pointer; }
+    .cta:active { transform: translateY(1px); }
+    .cta-note { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+    .cta-note b { color: var(--ink); }
+
+    /* CELULAR (mini-app real) */
+    .stage { display: flex; justify-content: center; padding: 26px 0 8px; }
+    .iphone {
       position: relative;
-      z-index: 3;
-      padding: 0 16px;
-      max-width: 660px;
-      margin: 0 auto;
+      z-index: 20;
+      width: clamp(274px, 64vw, 324px);
+      border-radius: 46px;
+      border: 8px solid var(--ink);
+      background: var(--ink);
+      padding: 10px;
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.12) inset,
+                  0 34px 75px -20px rgba(34, 49, 58, 0.65),
+                  0 16px 32px -12px rgba(0, 0, 0, 0.4);
+      transition: transform 0.25s ease;
     }
-    .logo {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 6px;
-      font-size: 19px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
+    .iphone:hover {
+      transform: translateY(-3px) scale(1.01);
     }
-    .logo .script {
-      font-size: 26px;
-      color: var(--terracotta);
+    .iphone-notch {
+      width: 96px;
+      height: 16px;
+      margin: 0 auto 8px;
+      border-radius: 999px;
+      background: var(--ink);
     }
-        .hero-title-wrap {
-      position: relative;
-      margin-top: 14px;
-      margin-bottom: 10px;
+    .iphone-screen {
+      overflow: hidden;
+      border-radius: 34px;
+      background: var(--olive);
+      color: var(--olive-text);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 540px;
     }
-    .eyebrow {
-      display: block;
-      font-family: var(--caixa), "Hanken Grotesk", sans-serif;
-      font-size: clamp(26px, 7.5vw, 52px);
-      line-height: 1.1;
-      font-weight: 800;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      margin: 0;
-    }
-    .hero-title {
-      display: block;
-      margin-top: 6px;
-      font-family: var(--font-script), "Yellowtail", cursive;
-      font-size: clamp(68px, 17.5vw, 148px);
-      line-height: 0.98;
-      font-weight: 400;
-      color: var(--terracotta);
-      text-shadow: 0 2px 0 rgba(140, 40, 10, 0.18);
-      margin-bottom: 12px;
-    }
-    .ene-wrap {
-      position: relative;
-      display: inline-block;
-    }
-    .til-svg {
-      position: absolute;
-      left: 50%;
-      top: -0.25em;
-      transform: translateX(-46%);
-      width: 0.54em;
-      height: 0.25em;
-      fill: currentColor;
-      pointer-events: none;
-      filter: drop-shadow(0 2px 0 rgba(140, 40, 10, 0.18));
-    }
-    .hero-subtitle {
-      margin-top: 12px;
-      font-family: var(--caixa);
-      font-size: clamp(23px, 5.8vw, 32px);
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      color: var(--olive);
-      line-height: 1.18;
-    }
-    .hero-lead {
-      max-width: 36ch;
-      margin: 4px auto 0;
-      font-size: clamp(14px, 2.8vw, 16px);
-      line-height: 1.45;
-      font-style: italic;
-      color: var(--muted);
-    }
-    .dores-wrap {
-      margin: 16px auto 18px;
-      font-size: clamp(17px, 3.8vw, 21px);
-      font-weight: 700;
-      color: var(--ink);
-    }
-    .dores-chamada {
-      display: block;
-      font-weight: 600;
-      color: var(--ink);
-    }
-    .rotating-phrase {
-      color: var(--terracotta);
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: clamp(19px, 4.4vw, 26px);
-      transition: opacity 0.24s ease;
-      display: inline-block;
-    }
-    .rotating-phrase.is-fading { opacity: 0; }
-    .hero-cta-wrap {
-      margin-top: 16px;
-    }
-    .cta-btn {
-      display: inline-flex;
+    .iphone-top {
+      display: flex;
       align-items: center;
-      justify-content: center;
-      min-height: 54px;
-      padding: 0 36px;
-      font-size: 18px;
-      font-weight: 700;
-      border-radius: 14px;
-      background: var(--terracotta);
-      color: var(--terracotta-text);
-      text-decoration: none;
-      box-shadow: 0 3px 0 var(--terracotta-2), 0 10px 24px -10px rgba(140, 40, 10, 0.45);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-    .cta-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 5px 0 var(--terracotta-2), 0 14px 28px -10px rgba(140, 40, 10, 0.55);
-    }
-    .hero-date {
-      margin-top: 10px;
+      justify-content: space-between;
+      padding: 14px 18px 10px;
       font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--olive);
     }
-    .hero-hint {
-      margin-top: 24px;
-      font-size: 15px;
-      font-weight: 500;
-      color: var(--muted);
-      line-height: 1.45;
-      text-align: center;
+    .iphone-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(251, 245, 230, 0.18);
+      font-size: 11px;
+      font-weight: 600;
     }
-    .hero-proof {
-      margin-top: 6px;
+    .iphone-body {
+      padding: 14px 18px 24px;
+    }
+    .iphone-quote {
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(251, 245, 230, 0.12);
       font-size: 14px;
+      line-height: 1.55;
+    }
+    .iphone-nav {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--card);
       color: var(--muted);
+      border-top: 1px solid rgba(251, 245, 230, 0.15);
+      padding: 10px 8px;
       text-align: center;
+      font-size: 10px;
+      font-weight: 600;
     }
-    .hero-proof .stars {
-      color: var(--gold);
-      letter-spacing: 2px;
-      font-size: 15px;
-    }
-    .hero-proof b {
-      color: var(--ink);
-      font-weight: 700;
-    }
+    .iphone-nav-active { color: var(--terracotta); }
 
-    /* 2 · PALCO + 3 LINHAS DE IMAGENS ATRÁS DO CELULAR (INTEGRADO NA HERO) */
+    /* ---- Mini-app interativo no celular do topo ---- */
+    .iphone:hover { transform: none; }
+    .iphone-screen.mini { position: relative; height: 540px; min-height: 0; justify-content: flex-start; }
+    .mini .iphone-top { position: absolute; top: 0; left: 0; right: 0; z-index: 3; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.4); }
+    .mini .iphone-pill { text-shadow: none; }
+    .mini-views { position: relative; flex: 1; min-height: 0; }
+    .mini-view { position: absolute; inset: 0; display: none; overflow-y: auto; background: var(--card); color: var(--ink); }
+    .mini-view.is-on { display: block; }
+    .mini-feed { height: 100%; overflow-y: scroll; scroll-snap-type: y mandatory; scrollbar-width: none; }
+    .mini-feed::-webkit-scrollbar { display: none; }
+    .ms { height: 100%; scroll-snap-align: start; scroll-snap-stop: always; padding: 52px 18px 18px; display: flex; flex-direction: column; justify-content: center; }
+    .ms-cover { background-size: cover; background-position: center; color: #fff; justify-content: flex-end; }
+    .ms-cream { background: #F4EAD3; color: var(--ink); }
+    .ms-green { background: var(--olive); color: var(--olive-text); }
+    .ms-kicker { font-size: 9.5px; font-weight: 700; letter-spacing: .14em; color: var(--gold); margin: 0; }
+    .ms-k-verde { color: var(--olive); } .ms-k-terra { color: var(--terracotta); }
+    .ms-big { font-size: 40px; line-height: 1; margin: 4px 0 6px; }
+    .ms-small { font-size: 12px; font-weight: 500; margin: 0; }
+    .ms-tiny { font-size: 11px; opacity: .8; margin: 2px 0 0; }
+    .ms-hint { font-size: 10.5px; margin-top: 14px; opacity: .85; animation: ms-up 1.6s infinite; }
+    @keyframes ms-up { 50% { transform: translateY(-4px); } }
+    .ms-ref { font-size: 12px; font-weight: 700; color: var(--terracotta); margin: 6px 0 8px; }
+    .ms-ref-gold { color: var(--gold); }
+    .ms-quote { font-size: 17px; line-height: 1.4; margin: 0; }
+    .ms-text { font-size: 13px; line-height: 1.5; margin: 6px 0 0; }
+    .ms-src { font-size: 9.5px; opacity: .7; margin-top: 12px; }
+    .ms-prayer { border: 1.5px dashed var(--gold); border-radius: 14px; padding: 12px; background: var(--card); }
+    .ms-amen { margin-top: 14px; border: 0; border-radius: 12px; padding: 11px; font: 700 14px var(--font-sans); background: var(--terracotta); color: var(--terracotta-text); box-shadow: 0 6px 12px -6px rgba(226,82,43,.6); }
+    .ms-amen.done { background: var(--olive); box-shadow: none; }
+    .ms-pad { padding: 52px 14px 16px; }
+    .ms-title { font-size: 26px; color: var(--terracotta); margin: 0; line-height: 1.1; }
+    .ms-emos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+    .ms-emo { position: relative; height: 62px; border: 0; border-radius: 12px; overflow: hidden; background-size: cover; background-position: center; color: #fff; font: 700 12px var(--font-sans); text-align: left; padding: 8px; display: flex; align-items: flex-end; }
+    .ms-emo::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 20%, rgba(15,20,25,.8)); }
+    .ms-emo span { position: relative; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+    .ms-psalm { margin-top: 10px; background: #F4EAD3; border-radius: 12px; padding: 12px; }
+    .ms-psalm .ms-quote { font-size: 14px; }
+    .ms-back { margin-top: 10px; border: 1px solid var(--terracotta); background: none; color: var(--terracotta); border-radius: 10px; padding: 6px 10px; font: 600 11px var(--font-sans); }
+    .ms-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+    .ms-item { display: flex; align-items: center; gap: 10px; background: #F4EAD3; border-radius: 12px; padding: 8px; cursor: pointer; }
+    .ms-item img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; }
+    .ms-item b { display: block; font-size: 13px; } .ms-item small { font-size: 11px; color: var(--muted); }
+    .ms-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
+    .ms-stats div { background: #F4EAD3; border-radius: 12px; text-align: center; padding: 8px 4px; }
+    .ms-stats b { display: block; font-size: 22px; color: var(--terracotta); } .ms-stats small { font-size: 10px; color: var(--muted); }
+    .ms-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-top: 8px; }
+    .ms-grid span { aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-size: 10px; font-weight: 700; background: #F4EAD3; color: var(--muted); }
+    .ms-grid span.ok { background: var(--olive); color: #fff; }
+    .mini-nav button { background: none; border: 0; font: inherit; color: inherit; padding: 0; }
+    .mini-nav .iphone-nav-active { color: var(--terracotta); }
+    .ms-toast { position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 11px; padding: 7px 12px; border-radius: 10px; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; z-index: 5; }
+    .ms-toast.show { opacity: 1; }
+
     .showcase-stage {
       position: relative;
       max-width: 1040px;
@@ -376,204 +297,6 @@
     }
     
     /* Phone Mockup (AUMENTADO CONFORME SOLICITADO) */
-    .iphone {
-      position: relative;
-      z-index: 20;
-      width: clamp(274px, 64vw, 324px);
-      border-radius: 46px;
-      border: 8px solid var(--ink);
-      background: var(--ink);
-      padding: 10px;
-      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.12) inset,
-                  0 34px 75px -20px rgba(34, 49, 58, 0.65),
-                  0 16px 32px -12px rgba(0, 0, 0, 0.4);
-      transition: transform 0.25s ease;
-    }
-    .iphone:hover {
-      transform: translateY(-3px) scale(1.01);
-    }
-    .iphone-notch {
-      width: 96px;
-      height: 16px;
-      margin: 0 auto 8px;
-      border-radius: 999px;
-      background: var(--ink);
-    }
-    .iphone-screen {
-      overflow: hidden;
-      border-radius: 34px;
-      background: var(--olive);
-      color: var(--olive-text);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 540px;
-    }
-    .iphone-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 18px 10px;
-      font-size: 13px;
-    }
-    .iphone-pill {
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: rgba(251, 245, 230, 0.18);
-      font-size: 11px;
-      font-weight: 600;
-    }
-    .iphone-body {
-      padding: 14px 18px 24px;
-    }
-    .iphone-quote {
-      margin-top: 16px;
-      padding: 14px;
-      border-radius: 16px;
-      background: rgba(251, 245, 230, 0.12);
-      font-size: 14px;
-      line-height: 1.55;
-    }
-    .iphone-nav {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      background: var(--card);
-      color: var(--muted);
-      border-top: 1px solid rgba(251, 245, 230, 0.15);
-      padding: 10px 8px;
-      text-align: center;
-      font-size: 10px;
-      font-weight: 600;
-    }
-    .iphone-nav-active { color: var(--terracotta); }
-    .showcase-caption { max-width: 520px; margin: 24px auto 0; padding: 0 20px; text-align: center; font-size: 14px; font-weight: 500; color: var(--muted); }
-    
-    /* 3 · AMPLIAR */
-    .expand-copy { font-size: 18px; line-height: 1.65; font-weight: 500; text-align: center; }
-    /* 4 · CUENTA DEL DÍA */
-    .receipt { padding: 28px 24px; }
-    .receipt-list { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
-    .receipt-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-bottom: 10px; border-bottom: 1px dashed var(--border); font-size: 16px; }
-    .receipt-val { flex-shrink: 0; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--muted); }
-    .receipt-highlight { margin-top: 8px; padding: 14px 16px; border-radius: 16px; background: var(--terracotta); color: var(--terracotta-text); display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 600; border-bottom: none; }
-    .receipt-foot { margin-top: 22px; text-align: center; font-size: 18px; font-weight: 600; }
-    /* 5 · DOR E PROMESSA */
-    .story-copy { margin-top: 24px; display: flex; flex-direction: column; gap: 16px; color: rgba(34, 49, 58, 0.92); }
-    .verse-card { margin-top: 28px; padding: 26px 24px; border-radius: 20px; border: 2px dashed rgba(181, 135, 43, 0.65); background: var(--card); text-align: center; box-shadow: 0 10px 26px -18px rgba(34, 49, 58, 0.22); }
-    .verse-mark { display: block; font-size: 46px; line-height: 0.9; color: rgba(181, 135, 43, 0.7); }
-    .verse-text { margin-top: -4px; font-size: 20px; line-height: 1.55; color: var(--ink); }
-    .verse-ref { margin-top: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
-    /* 6 · TU DÍA */
-    .day-cards { margin-top: 28px; display: flex; flex-direction: column; gap: 16px; }
-    .day-card { padding: 22px; overflow: hidden; }
-    .day-card--media { padding: 0; }
-    .day-card-head { display: flex; align-items: center; gap: 12px; }
-    .day-icon { width: 40px; height: 40px; border-radius: 999px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 18px; }
-    .day-icon--sun { background: rgba(233, 185, 73, 0.25); color: var(--gold-deep); }
-    .day-icon--dove { background: rgba(62, 90, 64, 0.14); color: var(--olive); }
-    .day-icon--moon { background: rgba(34, 49, 58, 0.1); color: var(--ink); }
-    .day-card h3 { font-size: 16px; font-weight: 700; }
-    .day-card p { margin-top: 12px; font-size: 16px; color: rgba(34, 49, 58, 0.88); }
-    .day-media-pad { padding: 0 12px 12px; }
-    .day-media-pad img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; }
-    /* 8 · EL PROGRAMA (VERDE OLIVA) */
-    .program { background: var(--olive); color: var(--olive-text); padding: 56px 20px; }
-    .program-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
-    .program-title { margin-top: 8px; font-size: 32px; line-height: 1.18; font-weight: 700; letter-spacing: -0.02em; }
-    .program-sub { margin-top: 10px; font-style: italic; opacity: 0.88; }
-    .timeline { position: relative; margin-top: 40px; display: flex; flex-direction: column; gap: 32px; }
-    .timeline::before { content: ""; position: absolute; top: 12px; bottom: 12px; left: 11px; width: 1px; background: rgba(233, 185, 73, 0.35); }
-    .week-block { position: relative; padding-left: 34px; }
-    .week-dot { position: absolute; top: 4px; left: 5px; width: 13px; height: 13px; border-radius: 999px; border: 2px solid var(--gold); background: var(--olive); }
-    .week-heading { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
-    .week-desc { margin-top: 6px; font-size: 15px; opacity: 0.9; }
-    .days-grid { margin-top: 14px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-    .day-tile { background: var(--card); color: var(--ink); border-radius: 16px; padding: 12px 14px; box-shadow: 0 6px 16px -12px rgba(0, 0, 0, 0.35); }
-    .day-num { display: block; font-size: 30px; line-height: 1; color: var(--terracotta); }
-    .day-name { margin-top: 4px; font-size: 13px; font-weight: 600; line-height: 1.3; }
-    .week-note { margin-top: 10px; font-size: 12px; font-weight: 500; color: rgba(233, 185, 73, 0.92); }
-    /* 9 · NO SOLO EL RETO */
-    .bonus-featured { margin-top: 28px; overflow: hidden; }
-    .bonus-featured-img { padding: 10px 10px 0; }
-    .bonus-featured-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 15px; }
-    .bonus-featured-body { padding: 20px 22px 24px; }
-    .bonus-tag { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--terracotta); }
-    .bonus-list { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
-    .bonus-item { display: flex; align-items: flex-start; gap: 14px; padding: 16px 18px; border-radius: 18px; }
-    .bonus-bullet { width: 34px; height: 34px; border-radius: 999px; background: rgba(226, 82, 43, 0.13); color: var(--terracotta); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: 700; font-size: 15px; }
-    .bonus-item p { font-size: 16px; line-height: 1.55; color: rgba(34, 49, 58, 0.9); }
-    /* 11 · DEMOS INTERACTIVAS */
-    .demo-tabs { margin-top: 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 6px; border-radius: 16px; border: 1px solid var(--border); background: rgba(235, 221, 192, 0.72); }
-    .demo-tab { border: none; background: transparent; color: var(--muted); border-radius: 12px; padding: 10px 8px; font-size: 13px; font-weight: 600; line-height: 1.2; transition: background 150ms ease, color 150ms ease; }
-    .demo-tab.is-active { background: var(--card); color: var(--terracotta); box-shadow: 0 4px 12px -8px rgba(34, 49, 58, 0.25); }
-    .demo-phone { max-width: 340px; margin: 24px auto 0; border-radius: 36px; border: 7px solid var(--ink); background: var(--ink); padding: 8px; box-shadow: 0 24px 56px -22px rgba(34, 49, 58, 0.45); }
-    .demo-screen { min-height: 430px; border-radius: 26px; background: var(--bg); padding: 16px; }
-    .demo-panel { display: none; }
-    .demo-panel.is-active { display: block; }
-    .demo-kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
-    .demo-sub { margin-top: 4px; font-size: 14px; color: var(--muted); }
-    .mood-chips { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px; }
-    .mood-chip { border: 1px solid var(--border); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; }
-    .mood-chip.is-active { background: var(--terracotta); border-color: var(--terracotta); color: var(--terracotta-text); }
-    .psalm-card { margin-top: 14px; padding: 16px; border-radius: 16px; border: 1px solid var(--border); background: var(--card); }
-    .psalm-meta { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracotta); }
-    .psalm-verse { margin-top: 8px; font-size: 17px; line-height: 1.5; }
-    .psalm-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
-    .psalm-prayer { margin-top: 12px; padding: 11px 12px; border-radius: 12px; background: rgba(244, 234, 211, 0.8); font-size: 12px; }
-    .streak-grid { margin-top: 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-    .streak-box { padding: 14px; border-radius: 16px; border: 1px solid var(--border); background: var(--card); text-align: center; }
-    .streak-num { font-size: 38px; line-height: 1; margin-top: 4px; }
-    .streak-lbl { margin-top: 4px; font-size: 11px; font-weight: 600; color: var(--muted); }
-    .week-strip { margin-top: 14px; padding: 14px; border-radius: 16px; border: 1px solid var(--border); background: var(--card); display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
-    .day-pill { width: 28px; height: 28px; margin: 6px auto 0; border-radius: 999px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; border: 1px dashed var(--border); color: var(--muted); }
-    .day-pill.is-done { border: none; background: var(--olive); color: var(--olive-text); }
-    .streak-btn { margin-top: 14px; width: 100%; border: none; border-radius: 999px; padding: 11px 16px; background: var(--terracotta); color: var(--terracotta-text); font-size: 12px; font-weight: 600; }
-    .streak-btn.is-done { background: var(--olive); }
-    .routine-list { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
-    .routine-row { width: 100%; border: 1px solid var(--border); background: var(--card); border-radius: 16px; padding: 14px; display: flex; align-items: center; justify-content: space-between; text-align: left; }
-    .routine-time { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink); }
-    .routine-name { font-size: 12px; color: var(--muted); }
-    .toggle-track { width: 44px; height: 24px; border-radius: 999px; background: var(--border); padding: 2px; display: flex; align-items: center; justify-content: flex-start; transition: background 160ms ease; }
-    .routine-row.is-on .toggle-track { background: var(--olive); justify-content: flex-end; }
-    .toggle-knob { width: 20px; height: 20px; border-radius: 999px; background: var(--card); box-shadow: 0 2px 4px rgba(0,0,0,0.15); }
-    /* 12 · OFERTA */
-    .offer-card { padding: 28px 22px; }
-    .checklist { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; }
-    .checklist li { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; line-height: 1.45; }
-    .check-dot { width: 22px; height: 22px; margin-top: 2px; border-radius: 999px; background: rgba(226, 82, 43, 0.15); color: var(--terracotta); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 13px; font-weight: 700; }
-    .plans { margin-top: 28px; display: flex; flex-direction: column; gap: 12px; }
-    .plan-btn { width: 100%; border: 2px solid var(--border); background: var(--card); border-radius: 16px; padding: 16px; text-align: left; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; transition: border-color 150ms ease, background 150ms ease; }
-    .plan-btn.is-selected { border-color: var(--terracotta); background: rgba(244, 234, 211, 0.65); }
-    .plan-badge { display: inline-block; margin-left: 6px; padding: 2px 10px; border-radius: 999px; background: var(--olive); color: var(--olive-text); font-size: 11px; font-weight: 600; }
-    .plan-price { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
-    .plan-unit { font-size: 12px; color: var(--muted); text-align: right; }
-    .offer-notice { display: none; margin-top: 12px; padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(62, 90, 64, 0.3); background: rgba(62, 90, 64, 0.1); text-align: center; font-size: 14px; font-weight: 500; }
-    .offer-notice.is-visible { display: block; }
-    .offer-fine { margin-top: 16px; text-align: center; font-size: 12px; line-height: 1.55; color: var(--muted); }
-    /* 13 · FAQ */
-    .faq-list { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
-    .faq-item { overflow: hidden; border-radius: 16px; }
-    .faq-q { width: 100%; border: none; background: transparent; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font-size: 16px; font-weight: 600; color: var(--ink); }
-    .faq-chevron { transition: transform 180ms ease; color: var(--muted); flex-shrink: 0; }
-    .faq-item.is-open .faq-chevron { transform: rotate(180deg); }
-    .faq-a { display: none; padding: 0 20px 16px; font-size: 15px; line-height: 1.6; color: var(--muted); }
-    .faq-item.is-open .faq-a { display: block; }
-    /* 14 · FECHO EMMANUEL */
-    .closing { position: relative; margin-top: 24px; overflow: hidden; border-top: 1px solid rgba(222, 207, 169, 0.85); border-bottom: 1px solid rgba(222, 207, 169, 0.85); }
-    .closing-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 26%; }
-    .closing-overlay { position: absolute; inset: 0; background: linear-gradient( to bottom, rgba(244, 234, 211, 0.8), rgba(244, 234, 211, 0.62) 50%, rgba(244, 234, 211, 0.86) ); }
-    .closing-inner { position: relative; padding: 68px 20px; text-align: center; }
-    .closing-title { font-size: 62px; line-height: 1; color: var(--ink); }
-    .closing-text { max-width: 30ch; margin: 16px auto 0; font-size: 18px; font-weight: 500; }
-    /* FOOTER & STICKY BAR */
-    .site-footer { padding: 32px 20px 96px; text-align: center; }
-    .site-footer p + p { margin-top: 8px; }
-    .footer-credit { font-size: 12px; color: var(--muted); }
-    .sticky-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; border-top: 1px solid rgba(222, 207, 169, 0.95); background: rgba(251, 245, 230, 0.95); backdrop-filter: blur(10px); padding: 12px 16px; transform: translateY(100%); transition: transform 280ms ease; }
-    .sticky-bar.is-visible { transform: translateY(0); }
-    .sticky-bar-inner { max-width: 520px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .sticky-text { font-size: 14px; font-weight: 600; line-height: 1.25; }
-    .sticky-cta { flex-shrink: 0; padding: 10px 20px; border-radius: 999px; background: var(--terracotta); color: var(--terracotta-text); font-size: 14px; font-weight: 600; }
     @keyframes marquee-left {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
@@ -582,167 +305,85 @@
       0% { transform: translateX(-50%); }
       100% { transform: translateX(0); }
     }
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.45; transform: scale(0.92); }
-      50% { opacity: 1; transform: scale(1.08); }
-    }
-    @media (min-width: 640px) {
-      .hero { padding: 48px 20px 60px; }
-      
-    .ene-til {
-      position: relative;
-      display: inline-block;
-    }
-    .ene-til::before {
-      content: "";
-      position: absolute;
-      left: 50%;
-      top: 0.05em;
-      transform: translateX(-50%);
-      width: 0.38em;
-      height: 0.14em;
-      background-color: currentColor;
-      -webkit-mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8 26 C22 8, 42 8, 50 19 C58 30, 78 30, 92 12 C82 34, 60 34, 50 23 C40 12, 20 12, 8 26 Z' fill='%23000'/%3E%3C/svg%3E") no-repeat center / contain;
-      mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8 26 C22 8, 42 8, 50 19 C58 30, 78 30, 92 12 C82 34, 60 34, 50 23 C40 12, 20 12, 8 26 Z' fill='%23000'/%3E%3C/svg%3E") no-repeat center / contain;
-      filter: drop-shadow(0 2px 0 rgba(140, 40, 10, 0.18));
-    }
-
-    .hero-title { font-size: 72px; }
-      .section-title { font-size: 30px; }
-      .closing-title { font-size: 72px; }
-      
-      .m-card { width: 128px; height: 160px; }
-    }
-
-    /* ---- Ajustes Reto de Adviento (cartões ilustrados, ícones, fundos) ---- */
     .m-card--art .m-card-img { object-position: center; }
     .m-card--art .m-card-grad { background: linear-gradient(180deg, rgba(20,24,30,0) 45%, rgba(20,24,30,.72)); }
-    .bonus-item { display: flex; align-items: center; gap: 14px; }
-    .bonus-icon { width: 58px; height: 58px; border-radius: 14px; object-fit: cover; flex-shrink: 0; box-shadow: 0 4px 10px -6px rgba(34,49,58,.4); }
-    .program { background-image: linear-gradient(rgba(47,93,58,.86), rgba(47,93,58,.92)), url("assets/fondo_verde.jpg"); background-size: cover; background-position: center; }
-    .pain-illustration { width: 100%; display: block; border-radius: 20px; }
-    .plan-price { white-space: nowrap; }
-    .closing .closing-overlay { background: linear-gradient(180deg, rgba(18,22,48,.30), rgba(18,22,48,.62)) !important; opacity: 1 !important; }
-    .closing .closing-bg { object-position: 50% 35%; filter: none !important; opacity: 1 !important; }
-    .closing .closing-title, .closing .closing-text { color: #FFF8EC !important; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+    .showcase-stage { margin-top: 18px; overflow: hidden; max-width: 100vw; }
+    html { overflow-x: hidden; }
+    .stage-cap { text-align: center; font-size: 14px; color: var(--muted); margin: 6px 0 0; }
 
-    /* ---- Mini-app interativo no celular do topo ---- */
-    .iphone:hover { transform: none; }
-    .iphone-screen.mini { position: relative; height: 540px; min-height: 0; justify-content: flex-start; }
-    .mini .iphone-top { position: absolute; top: 0; left: 0; right: 0; z-index: 3; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.4); }
-    .mini .iphone-pill { text-shadow: none; }
-    .mini-views { position: relative; flex: 1; min-height: 0; }
-    .mini-view { position: absolute; inset: 0; display: none; overflow-y: auto; background: var(--card); color: var(--ink); }
-    .mini-view.is-on { display: block; }
-    .mini-feed { height: 100%; overflow-y: scroll; scroll-snap-type: y mandatory; scrollbar-width: none; }
-    .mini-feed::-webkit-scrollbar { display: none; }
-    .ms { height: 100%; scroll-snap-align: start; scroll-snap-stop: always; padding: 52px 18px 18px; display: flex; flex-direction: column; justify-content: center; }
-    .ms-cover { background-size: cover; background-position: center; color: #fff; justify-content: flex-end; }
-    .ms-cream { background: #F4EAD3; color: var(--ink); }
-    .ms-green { background: var(--olive); color: var(--olive-text); }
-    .ms-kicker { font-size: 9.5px; font-weight: 700; letter-spacing: .14em; color: var(--gold); margin: 0; }
-    .ms-k-verde { color: var(--olive); } .ms-k-terra { color: var(--terracotta); }
-    .ms-big { font-size: 40px; line-height: 1; margin: 4px 0 6px; }
-    .ms-small { font-size: 12px; font-weight: 500; margin: 0; }
-    .ms-tiny { font-size: 11px; opacity: .8; margin: 2px 0 0; }
-    .ms-hint { font-size: 10.5px; margin-top: 14px; opacity: .85; animation: ms-up 1.6s infinite; }
-    @keyframes ms-up { 50% { transform: translateY(-4px); } }
-    .ms-ref { font-size: 12px; font-weight: 700; color: var(--terracotta); margin: 6px 0 8px; }
-    .ms-ref-gold { color: var(--gold); }
-    .ms-quote { font-size: 17px; line-height: 1.4; margin: 0; }
-    .ms-text { font-size: 13px; line-height: 1.5; margin: 6px 0 0; }
-    .ms-src { font-size: 9.5px; opacity: .7; margin-top: 12px; }
-    .ms-prayer { border: 1.5px dashed var(--gold); border-radius: 14px; padding: 12px; background: var(--card); }
-    .ms-amen { margin-top: 14px; border: 0; border-radius: 12px; padding: 11px; font: 700 14px var(--font-sans); background: var(--terracotta); color: var(--terracotta-text); box-shadow: 0 6px 12px -6px rgba(226,82,43,.6); }
-    .ms-amen.done { background: var(--olive); box-shadow: none; }
-    .ms-pad { padding: 52px 14px 16px; }
-    .ms-title { font-size: 26px; color: var(--terracotta); margin: 0; line-height: 1.1; }
-    .ms-emos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
-    .ms-emo { position: relative; height: 62px; border: 0; border-radius: 12px; overflow: hidden; background-size: cover; background-position: center; color: #fff; font: 700 12px var(--font-sans); text-align: left; padding: 8px; display: flex; align-items: flex-end; }
-    .ms-emo::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 20%, rgba(15,20,25,.8)); }
-    .ms-emo span { position: relative; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
-    .ms-psalm { margin-top: 10px; background: #F4EAD3; border-radius: 12px; padding: 12px; }
-    .ms-psalm .ms-quote { font-size: 14px; }
-    .ms-back { margin-top: 10px; border: 1px solid var(--terracotta); background: none; color: var(--terracotta); border-radius: 10px; padding: 6px 10px; font: 600 11px var(--font-sans); }
-    .ms-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
-    .ms-item { display: flex; align-items: center; gap: 10px; background: #F4EAD3; border-radius: 12px; padding: 8px; cursor: pointer; }
-    .ms-item img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; }
-    .ms-item b { display: block; font-size: 13px; } .ms-item small { font-size: 11px; color: var(--muted); }
-    .ms-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
-    .ms-stats div { background: #F4EAD3; border-radius: 12px; text-align: center; padding: 8px 4px; }
-    .ms-stats b { display: block; font-size: 22px; color: var(--terracotta); } .ms-stats small { font-size: 10px; color: var(--muted); }
-    .ms-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-top: 8px; }
-    .ms-grid span { aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-size: 10px; font-weight: 700; background: #F4EAD3; color: var(--muted); }
-    .ms-grid span.ok { background: var(--olive); color: #fff; }
-    .mini-nav button { background: none; border: 0; font: inherit; color: inherit; padding: 0; }
-    .mini-nav .iphone-nav-active { color: var(--terracotta); }
-    .ms-toast { position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 11px; padding: 7px 12px; border-radius: 10px; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; z-index: 5; }
-    .ms-toast.show { opacity: 1; }
+    /* SOLO EN */
+    .solo { padding: 34px 0 10px; text-align: center; }
+    .solo h2 { font-family: var(--caixa); font-weight: 600; font-size: 26px; margin: 0 0 8px; }
+    .feat { margin-top: 26px; }
+    .feat img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin: 0 auto 12px; box-shadow: 0 8px 18px -10px rgba(34,49,58,.5); }
+    .feat h3 { font-family: var(--caixa); font-weight: 700; font-size: 23px; margin: 0 0 6px; }
+    .feat p { margin: 0 auto; max-width: 400px; color: var(--muted); }
+
+    /* REGALOS */
+    .gifts { margin: 34px 0 0; padding: 26px 20px; background: var(--card); border: 1px solid var(--border); border-radius: 22px; }
+    .gifts h2 { font-family: var(--caixa); font-weight: 700; font-size: 22px; margin: 0; text-align: center; }
+    .gifts .sub { text-align: center; color: var(--muted); font-size: 15px; margin: 4px 0 14px; }
+    .gift { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-top: 1px dashed var(--border); }
+    .gift:first-of-type { border-top: 0; }
+    .gift img { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
+    .gift div { text-align: left; }
+    .gift b { display: block; font-size: 16px; }
+    .gift span { font-size: 14px; color: var(--muted); }
+
+    /* POR QUÉ CONFIAR (no lugar de depoimentos, que ainda não temos) */
+    .trust { margin-top: 34px; padding: 30px 22px; background: var(--olive); color: var(--olive-text); border-radius: 22px; }
+    .trust h2 { font-family: var(--caixa); font-weight: 600; font-size: 22px; margin: 0 0 12px; text-align: center; }
+    .trust ul { list-style: none; padding: 0; margin: 0; }
+    .trust li { padding: 8px 0 8px 30px; position: relative; font-size: 16px; }
+    .trust li::before { content: "✦"; position: absolute; left: 4px; color: var(--gold); }
+    .verse { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid rgba(251,245,230,.2); text-align: center; font-size: 19px; line-height: 1.45; }
+    .verse small { display: block; font-family: var(--font-sans); font-style: normal; font-size: 12px; letter-spacing: .18em; color: var(--gold); margin-top: 8px; }
+
+    /* PLANES */
+    .plans { margin-top: 34px; padding-bottom: 120px; }
+    .plans h2 { font-family: var(--caixa); font-weight: 700; font-size: 26px; text-align: center; margin: 0 0 4px; }
+    .plans .sub { text-align: center; color: var(--muted); margin: 0 0 16px; }
+    .plan { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px; margin-top: 12px; border-radius: 18px;
+      background: var(--card); border: 2px solid var(--border); text-decoration: none; color: var(--ink); }
+    .plan.best { border-color: var(--terracotta); box-shadow: 0 10px 22px -14px rgba(226,82,43,.7); }
+    .plan b { font-size: 18px; }
+    .plan .tag { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--olive); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .04em; vertical-align: 2px; }
+    .plan small { display: block; color: var(--muted); font-size: 14px; }
+    .plan .price { text-align: right; white-space: nowrap; }
+    .plan .price strong { font-size: 22px; }
+    .plan .price small { font-size: 13px; }
+    .guarantee { display: flex; gap: 12px; align-items: center; margin-top: 18px; padding: 14px 16px; border-radius: 16px; background: var(--secondary); font-size: 15px; }
+    .guarantee span { font-size: 28px; }
+    .foot { text-align: center; font-size: 12px; color: var(--muted); padding: 18px 0 0; }
+
+    /* BARRA FIXA */
+    .sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: rgba(253,251,244,.96); border-top: 1px solid var(--border); backdrop-filter: blur(8px); }
+    .sticky .in { max-width: 520px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .sticky p { margin: 0; font-size: 14px; line-height: 1.25; }
+    .sticky a { flex-shrink: 0; padding: 12px 18px; border-radius: 999px; background: var(--terracotta); color: #fff; font-weight: 700; text-decoration: none; font-size: 15px; }
   </style>
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '4415659575362588');
-    fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=4415659575362588&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
 </head>
 <body>
-  <main>
-    <!-- 1 · HERO -->
-    <section id="hero" class="hero">
-      <canvas class="neve" id="neve" aria-hidden="true"></canvas>
-      <div class="estrelas" aria-hidden="true">
-        <svg class="estrela e1" viewBox="0 0 40 40"><path d="M20 0c1.2 11 3.8 16.6 20 20-16.2 3.4-18.8 9-20 20-1.2-11-3.8-16.6-20-20C16.2 16.6 18.8 11 20 0z"/></svg>
-        <svg class="estrela e2" viewBox="0 0 40 40"><path d="M20 0c1.2 11 3.8 16.6 20 20-16.2 3.4-18.8 9-20 20-1.2-11-3.8-16.6-20-20C16.2 16.6 18.8 11 20 0z"/></svg>
-        <svg class="estrela e3" viewBox="0 0 40 40"><path d="M20 0c1.2 11 3.8 16.6 20 20-16.2 3.4-18.8 9-20 20-1.2-11-3.8-16.6-20-20C16.2 16.6 18.8 11 20 0z"/></svg>
-      </div>
+  <section class="hero">
+    <div class="wrap">
+      <img class="app-icon" src="assets/icono_app.png" alt="Evangelio de Hoy" />
+      <p class="kicker">Reto de Adviento · 25 días</p>
+      <h1>El Salmo y el Evangelio de cada día, <span class="script">en 2 minutos</span></h1>
+      <p class="lead">Explicados con palabras sencillas, con una oración corta y un propósito para vivirlo. Prepara tu corazón para la Navidad.</p>
+      <a class="cta go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">Empieza hoy el Reto de Adviento</a>
+      <p class="cta-note">Desde <b>2,50 €/mes</b> · Acceso inmediato en tu móvil · Garantía de 7 días</p>
+    </div>
+  </section>
 
-      <div class="hero-txt">
-        <div class="logo">
-          <span>Evangelio</span>
-          <span class="script">de Hoy</span>
-        </div>
-
-        <div class="hero-title-wrap">
-          <p class="eyebrow">RETO DE</p>
-          <h1 class="hero-title script">Adviento</h1>
-        </div>
-
-        <p class="hero-subtitle">25 días para preparar tu corazón para la Navidad</p>
-        <p class="hero-lead">El Salmo y el Evangelio de cada día, explicados en 2 minutos.</p>
-
-        <p class="dores-wrap">
-          <span class="dores-chamada">Este Adviento, lleva a Dios</span>
-          <span id="rotating-phrase" class="rotating-phrase" aria-live="polite">tus prisas</span>
-        </p>
-
-        <div class="hero-cta-wrap">
-          <a href="#oferta" class="cta-btn">Empezar el Reto de Adviento</a>
-          <p class="hero-date" id="hero-date">30 DE NOVIEMBRE · <b>EMPIEZA EL RETO</b></p>
-        </div>
-      </div>
-
-      <!-- PALCO COM CELULAR E CARRUSEL ATRÁS DENTRO DA HERO -->
-      <div class="showcase-stage">
+  <section class="showcase-stage">
         <div class="marquee-wrap" aria-hidden="true">
           <div class="marquee-track marquee-left" id="marquee-row-1"></div>
           <div class="marquee-track marquee-right" id="marquee-row-2"></div>
           <div class="marquee-track marquee-left-fast" id="marquee-row-3"></div>
         </div>
-
-        <div class="iphone">
-          <div class="iphone-notch"></div>
+    <div class="iphone">
+      <div class="iphone-notch"></div>
           <div class="iphone-screen mini" id="mini">
             <div class="iphone-top">
               <span><strong>Evangelio</strong> <span class="script" style="color: var(--gold); font-size: 14px;">de Hoy</span></span>
@@ -828,436 +469,149 @@
             <div class="ms-toast" id="mini-toast"></div>
           </div>
         </div>
+  </section>
+  <p class="stage-cap">Pruébalo aquí: desliza hacia arriba y toca las pestañas.</p>
+
+  <section class="solo">
+    <div class="wrap">
+      <h2>Solo en Evangelio de Hoy:</h2>
+      <div class="feat">
+        <img src="assets/cards/evangelio.jpg" alt="" loading="lazy" />
+        <h3>Entiende el Evangelio de hoy</h3>
+        <p>Cada día, el Salmo y el Evangelio de la Misa, explicados en 2 minutos: qué dice, qué significa y qué te dice a ti hoy.</p>
+      </div>
+      <div class="feat">
+        <img src="assets/cards/que_te_pasa.jpg" alt="" loading="lazy" />
+        <h3>Encuentra la paz de Dios</h3>
+        <p>«¿Qué te pasa hoy?»: ansiedad, miedo, insomnio, un duelo, los hijos. Toca lo que sientes y encuentra el Salmo y la oración para ese momento.</p>
+      </div>
+      <div class="feat">
+        <img src="assets/cards/racha_habito.jpg" alt="" loading="lazy" />
+        <h3>Construye un hábito diario</h3>
+        <p>Una pantalla al día. Cada día que rezas queda marcado: 25 días de Adviento hasta la Nochebuena, y después, todo el año.</p>
+      </div>
+      <div class="feat">
+        <img src="assets/cards/rosario.jpg" alt="" loading="lazy" />
+        <h3>Y mucho más…</h3>
+        <p>Novenas, el Rosario guiado, el santo del día y una oración para dormir en paz.</p>
       </div>
 
-      <p class="showcase-caption">Pruébalo aquí: desliza hacia arriba y toca las pestañas. Un día, una pantalla, 2 minutos.</p>
-    </section>
-
-    <!-- 3 · AMPLIAR -->
-    <section class="section">
-      <div class="container">
-        <p class="expand-copy">
-          El reto es solo el comienzo. Cada día del año tienes el Salmo y el Evangelio de la Misa
-          explicados, 150 Salmos para cada momento de tu vida, novenas, el Rosario guiado y mucho más.
-        </p>
+      <div class="gifts">
+        <h2>🎁 3 regalos de Navidad incluidos</h2>
+        <p class="sub">Listos para imprimir y usar en familia este mes</p>
+        <div class="gift"><img src="assets/cards/novenas.jpg" alt="" loading="lazy" /><div><b>Novena de Navidad en familia</b><span>9 días listos para rezar, del 16 al 24 de diciembre</span></div></div>
+        <div class="gift"><img src="assets/cards/adviento.jpg" alt="" loading="lazy" /><div><b>Calendario de Adviento para niños</b><span>25 casillas con un versículo y una buena obra</span></div></div>
+        <div class="gift"><img src="assets/cards/navidad_belen.jpg" alt="" loading="lazy" /><div><b>Bendiciones para la mesa de Navidad</b><span>6 tarjetas para Nochebuena, Navidad, Año Nuevo y Reyes</span></div></div>
       </div>
-    </section>
+      <a class="cta go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">Empieza hoy el Reto de Adviento</a>
 
-    <!-- 4 · VIRADA EMOCIONAL -->
-    <section class="section">
-      <div class="container">
-        <div class="card-parchment receipt">
-          <p class="eyebrow text-center">TU DICIEMBRE</p>
-          <ul class="receipt-list">
-            <li class="receipt-row"><span>Compras de Navidad</span><span class="receipt-val">12 h</span></li>
-            <li class="receipt-row"><span>Cenas y compromisos</span><span class="receipt-val">15 h</span></li>
-            <li class="receipt-row"><span>Redes sociales</span><span class="receipt-val">70 h</span></li>
-            <li class="receipt-row"><span>Preocupaciones</span><span class="receipt-val">todo el mes</span></li>
-            <li class="receipt-highlight"><span>2 minutos al día con Dios</span><span>lo que da sentido a todo</span></li>
-          </ul>
-          <p class="receipt-foot">Lo que más importa de la Navidad cabe en 2 minutos al día.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5 · DOR E PROMESSA -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">¿Cuántas Navidades han pasado corriendo?</h2>
-
-        <div class="photo-frame" style="margin-top: 24px;">
-          <img src="assets/ilustracion_familia.jpg" alt="Familia rezando junta antes de cenar" loading="lazy" class="pain-illustration" />
-        </div>
-
-        <div class="story-copy">
-          <p>
-            Cada diciembre nos prometemos vivir la Navidad de verdad. Y cuando nos damos cuenta, ya es
-            24: entre compras, cenas y pendientes, no hubo tiempo para lo esencial. No es falta de fe.
-            Es que nadie te lo puso fácil.
-          </p>
-          <p>
-            Este año puede ser distinto. Evangelio de Hoy te acompaña cada día del Adviento: abres el
-            móvil y ahí está el Salmo y el Evangelio de la Misa del día, explicados con palabras
-            sencillas, una oración de 30 segundos y un propósito para vivirlo hoy. Deslizas, lees,
-            rezas. Dos minutos.
-          </p>
-        </div>
-
-        <figure class="verse-card">
-          <span class="verse-mark serif-italic" aria-hidden="true">«</span>
-          <blockquote class="verse-text serif-italic">
-            «Preparad el camino del Señor: haced derechas sus sendas.»
-          </blockquote>
-          <figcaption class="verse-ref">— MATEO 3, 3</figcaption>
-        </figure>
-
-        <div class="text-center" style="margin-top: 28px;">
-          <a href="#oferta" class="cta-btn">Empezar el Reto de Adviento</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6 · ASÍ ES TU DÍA -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">Así es tu día con Evangelio de Hoy</h2>
-
-        <div class="day-cards">
-          <article class="card-parchment day-card day-card--media">
-            <div style="padding: 22px;">
-              <div class="day-card-head">
-                <span class="day-icon day-icon--sun" aria-hidden="true">☀</span>
-                <h3>Por la mañana · 2 min</h3>
-              </div>
-              <p>
-                El Salmo y el Evangelio del día, explicados y comentados. Qué dice, qué significa y qué
-                te dice a ti hoy.
-              </p>
-            </div>
-            <div class="day-media-pad">
-              <img src="assets/mockup_manana.jpg" alt="Móvil abierto con Evangelio de Hoy sobre una mesa de madera con café con leche, rosario y Biblia" loading="lazy" />
-            </div>
-          </article>
-
-          <article class="card-parchment day-card">
-            <div class="day-card-head">
-              <span class="day-icon day-icon--dove" aria-hidden="true">🕊</span>
-              <h3>Durante el día · cuando lo necesites</h3>
-            </div>
-            <p>
-              <em>«¿Qué te pasa hoy?»</em> Ansiedad, miedo, un hijo que se aleja, un ser querido
-              enfermo, un duelo. Toca lo que sientes y encuentra el Salmo y la oración para ese momento.
-            </p>
-          </article>
-
-          <article class="card-parchment day-card day-card--media">
-            <div style="padding: 22px;">
-              <div class="day-card-head">
-                <span class="day-icon day-icon--moon" aria-hidden="true">☾</span>
-                <h3>Por la noche · 1 min · Para dormir en paz</h3>
-              </div>
-              <p><em>Para dormir en paz.</em> Repasa tu día con Dios y entrégale lo que te preocupa.</p>
-            </div>
-            <div class="day-media-pad">
-              <img src="assets/mockup_noche.jpg" alt="Móvil en la mesita de noche con la oración Para dormir en paz, rosario y lámpara cálida" loading="lazy" />
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7 · TESTIMONIOS (OCULTO HASTA TENER EVALUACIONES REALES) -->
-    <section id="testimonios" hidden aria-hidden="true" data-reserved="true"></section>
-
-    <!-- 8 · EL PROGRAMA -->
-    <section class="program">
-      <div class="container">
-        <div class="text-center">
-          <p class="program-eyebrow">EL PROGRAMA · 4 SEMANAS</p>
-          <h2 class="program-title">25 días para preparar la Navidad</h2>
-          <p class="program-sub">Cada día, el Evangelio de la Misa. Cada semana, un paso.</p>
-        </div>
-
-        <div class="timeline">
-          <div class="week-block">
-            <span class="week-dot" aria-hidden="true"></span>
-            <h3 class="week-heading">SEMANA 1 · VELAD</h3>
-            <p class="week-desc">Despertar el corazón: Dios viene y quiere encontrarte despierto.</p>
-            <div class="days-grid">
-              <div class="day-tile"><span class="day-num script">30</span><p class="day-name">Seguidme</p></div>
-              <div class="day-tile"><span class="day-num script">1</span><p class="day-name">Dios se revela a los sencillos</p></div>
-              <div class="day-tile"><span class="day-num script">3</span><p class="day-name">La casa sobre piedra</p></div>
-              <div class="day-tile"><span class="day-num script">4</span><p class="day-name">¿Creéis que puedo hacerlo?</p></div>
-            </div>
-          </div>
-          <div class="week-block">
-            <span class="week-dot" aria-hidden="true"></span>
-            <h3 class="week-heading">SEMANA 2 · PREPARAD EL CAMINO</h3>
-            <p class="week-desc">Quitar lo que estorba: prisas, rencores, distracciones.</p>
-            <div class="days-grid">
-              <div class="day-tile"><span class="day-num script">6</span><p class="day-name">Preparad el camino del Señor</p></div>
-              <div class="day-tile"><span class="day-num script">7</span><p class="day-name">Levántate y anda</p></div>
-              <div class="day-tile"><span class="day-num script">8</span><p class="day-name">La Inmaculada: hágase en mí</p></div>
-              <div class="day-tile"><span class="day-num script">9</span><p class="day-name">Venid a mí los agobiados</p></div>
-            </div>
-          </div>
-          <div class="week-block">
-            <span class="week-dot" aria-hidden="true"></span>
-            <h3 class="week-heading">SEMANA 3 · ALEGRAOS</h3>
-            <p class="week-desc">La alegría de quien sabe que Dios está cerca.</p>
-            <div class="days-grid">
-              <div class="day-tile"><span class="day-num script">13</span><p class="day-name">Domingo de la alegría</p></div>
-              <div class="day-tile"><span class="day-num script">15</span><p class="day-name">Los dos hijos</p></div>
-              <div class="day-tile"><span class="day-num script">16</span><p class="day-name">¿Eres tú el que ha de venir?</p></div>
-              <div class="day-tile"><span class="day-num script">17</span><p class="day-name">La familia de Jesús</p></div>
-            </div>
-          </div>
-          <div class="week-block">
-            <span class="week-dot" aria-hidden="true"></span>
-            <h3 class="week-heading">SEMANA 4 · EMMANUEL</h3>
-            <p class="week-desc">Dios con nosotros: preparar el Belén del corazón.</p>
-            <div class="days-grid">
-              <div class="day-tile"><span class="day-num script">20</span><p class="day-name">El sí de María</p></div>
-              <div class="day-tile"><span class="day-num script">21</span><p class="day-name">María se pone en camino</p></div>
-              <div class="day-tile"><span class="day-num script">22</span><p class="day-name">El Magníficat</p></div>
-              <div class="day-tile"><span class="day-num script">24</span><p class="day-name">Nochebuena</p></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9 · NO SOLO EL RETO -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">No solo el Adviento</h2>
-
-        <div class="card-parchment bonus-featured">
-          <div class="bonus-featured-img">
-            <img src="assets/mockup_familia.jpg" alt="Madre rezando con su hijo leyendo el Salmo 126 Por mis hijos en Evangelio de Hoy" loading="lazy" />
-          </div>
-          <div class="bonus-featured-body">
-            <p class="bonus-tag">¿QUÉ TE PASA HOY?</p>
-            <h3 style="margin-top: 6px; font-size: 18px;">150 Salmos explicados para cada momento</h3>
-            <p style="margin-top: 6px; font-size: 16px; color: rgba(34, 49, 58, 0.86);">
-              ansiedad, miedo, insomnio, culpa, duelo, hijos, gratitud.
-            </p>
-          </div>
-        </div>
-
-        <ul class="bonus-list">
-          <li class="card-parchment bonus-item">
-            <img class="bonus-icon" src="assets/cards/novenas.jpg" alt="" loading="lazy" />
-            <p><strong>30 novenas con contador de 9 días:</strong> te avisa cada día para que no la dejes a medias.</p>
-          </li>
-          <li class="card-parchment bonus-item">
-            <img class="bonus-icon" src="assets/cards/rosario.jpg" alt="" loading="lazy" />
-            <p><strong>El Rosario guiado:</strong> los misterios del día, cuenta a cuenta, sin perderte.</p>
-          </li>
-          <li class="card-parchment bonus-item">
-            <img class="bonus-icon" src="assets/cards/santo_del_dia.jpg" alt="" loading="lazy" />
-            <p><strong>El santo del día y a qué santo pedir:</strong> San José, Santa Rita, San Judas Tadeo, San Antonio…</p>
-          </li>
-          <li class="card-parchment bonus-item">
-            <img class="bonus-icon" src="assets/cards/confesarse.jpg" alt="" loading="lazy" />
-            <p><strong>Volver a confesarte:</strong> un examen de conciencia guiado y el paso a paso, sin vergüenza.</p>
-          </li>
-          <li class="card-parchment bonus-item">
-            <img class="bonus-icon" src="assets/cards/para_dormir.jpg" alt="" loading="lazy" />
-            <p><strong>Para dormir en paz:</strong> un minuto de oración antes de dormir.</p>
-          </li>
+      <div class="trust">
+        <h2>Hecho para católicos de España</h2>
+        <ul>
+          <li>Sigue el calendario litúrgico: el Salmo y el Evangelio de la Misa de cada día.</li>
+          <li>Texto de la Sagrada Biblia de Félix Torres Amat.</li>
+          <li>Con obras de Murillo, Velázquez, Zurbarán y El Greco.</li>
+          <li>Funciona en cualquier móvil, sin descargar nada de la tienda.</li>
         </ul>
+        <p class="verse serif-italic">«Venid a mí todos los que andáis agobiados con trabajos y cargas, que yo os aliviaré.»<small>MATEO 11, 28</small></p>
       </div>
-    </section>
-
-    <!-- 11 · HAY MUCHO MÁS (3 DEMOS INTERACTIVAS) -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">Hay mucho más en Evangelio de Hoy</h2>
-
-        <div class="demo-tabs" role="tablist" aria-label="Demostraciones de la aplicación">
-          <button type="button" class="demo-tab is-active" role="tab" aria-selected="true" data-tab="hoy">¿Qué te pasa hoy?</button>
-          <button type="button" class="demo-tab" role="tab" aria-selected="false" data-tab="racha">Tu racha</button>
-          <button type="button" class="demo-tab" role="tab" aria-selected="false" data-tab="rutina">Tu rutina</button>
-        </div>
-
-        <div class="demo-phone">
-          <div class="iphone-notch"></div>
-          <div class="demo-screen">
-            <!-- Panel 1: ¿Qué te pasa hoy? -->
-            <div class="demo-panel is-active" id="panel-hoy">
-              <p class="demo-kicker">¿Qué te pasa hoy?</p>
-              <p class="demo-sub">Toca lo que sientes y aparece el Salmo para ese momento.</p>
-              <div class="mood-chips" id="mood-chips"></div>
-              <div class="psalm-card">
-                <p class="psalm-meta" id="psalm-meta"></p>
-                <p class="psalm-verse serif-italic" id="psalm-verse"></p>
-                <p class="psalm-note" id="psalm-note"></p>
-                <div class="psalm-prayer" id="psalm-prayer"></div>
-              </div>
-            </div>
-
-            <!-- Panel 2: Tu racha -->
-            <div class="demo-panel" id="panel-racha">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <p class="demo-kicker">Tu racha</p>
-                <span style="padding: 2px 10px; border-radius: 999px; background: var(--secondary); font-size: 10px; font-weight: 600; color: var(--muted);">Ejemplo</span>
-              </div>
-              <p class="demo-sub">Cada día que rezas queda marcado.</p>
-              <div class="streak-grid">
-                <div class="streak-box">
-                  <div style="color: var(--terracotta); font-size: 18px;">✦</div>
-                  <p class="streak-num script" id="streak-num">3</p>
-                  <p class="streak-lbl" id="streak-label">Racha actual · 3 días</p>
-                </div>
-                <div class="streak-box">
-                  <div style="color: var(--gold-deep); font-size: 18px;">★</div>
-                  <p class="streak-num script">13</p>
-                  <p class="streak-lbl">Mayor racha · 13 días</p>
-                </div>
-              </div>
-              <div class="week-strip" id="week-strip"></div>
-              <button type="button" class="streak-btn" id="streak-toggle">Marcar mi oración de hoy</button>
-            </div>
-
-            <!-- Panel 3: Tu rutina -->
-            <div class="demo-panel" id="panel-rutina">
-              <p class="demo-kicker">Tu rutina</p>
-              <p class="demo-sub">Elige a qué hora quieres rezar y el móvil te avisa.</p>
-              <div class="routine-list">
-                <button type="button" class="routine-row is-on" aria-pressed="true">
-                  <div><p class="routine-time">07:30</p><p class="routine-name">Evangelio de hoy</p></div>
-                  <span class="toggle-track"><span class="toggle-knob"></span></span>
-                </button>
-                <button type="button" class="routine-row is-on" aria-pressed="true">
-                  <div><p class="routine-time">13:00</p><p class="routine-name">Salmo</p></div>
-                  <span class="toggle-track"><span class="toggle-knob"></span></span>
-                </button>
-                <button type="button" class="routine-row is-on" aria-pressed="true">
-                  <div><p class="routine-time">22:30</p><p class="routine-name">Para dormir en paz</p></div>
-                  <span class="toggle-track"><span class="toggle-knob"></span></span>
-                </button>
-              </div>
-              <p class="demo-sub text-center" style="margin-top: 14px; font-size: 12px;">
-                Toca un aviso para activarlo o pausarlo.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 12 · OFERTA -->
-    <section id="oferta" class="section" style="scroll-margin-top: 24px;">
-      <div class="container">
-        <div class="card-parchment offer-card">
-          <p class="eyebrow text-center" style="color: var(--terracotta);">OFERTA DE ADVIENTO</p>
-          <h2 class="section-title" style="margin-top: 8px;">Empieza hoy el Reto de Adviento</h2>
-
-          <ul class="checklist">
-            <li><span class="check-dot" aria-hidden="true">✓</span><span>El Salmo y el Evangelio de cada día, explicados en 2 minutos</span></li>
-            <li><span class="check-dot" aria-hidden="true">✓</span><span>El Reto de Adviento: 25 días hasta la Nochebuena</span></li>
-            <li><span class="check-dot" aria-hidden="true">✓</span><span>150 Salmos para cada momento de tu vida</span></li>
-            <li><span class="check-dot" aria-hidden="true">✓</span><span>30 novenas, el Rosario guiado y el santo del día</span></li>
-                        <li><span class="check-dot" aria-hidden="true">✓</span><span>Funciona en cualquier móvil, sin descargar nada de la tienda</span></li>
-          </ul>
-
-          <div class="plans" role="radiogroup" aria-label="Elige tu plan">
-            <button type="button" class="plan-btn is-selected" role="radio" aria-checked="true" data-plan="anual">
-              <div>
-                <strong>Anual</strong><span class="plan-badge">Recomendado</span>
-                <p style="margin-top: 4px; font-size: 14px; color: var(--muted);">Equivale a 2,50 € al mes · Ahorra un 50%</p>
-              </div>
-              <div>
-                <p class="plan-price">29,99 €</p>
-                <p class="plan-unit">/año</p>
-              </div>
-            </button>
-
-            <button type="button" class="plan-btn" role="radio" aria-checked="false" data-plan="mensual">
-              <div>
-                <strong>Mensual</strong>
-                <p style="margin-top: 4px; font-size: 14px; color: var(--muted);">Cancela cuando quieras</p>
-              </div>
-              <div>
-                <p class="plan-price">4,99 €</p>
-                <p class="plan-unit">/mes</p>
-              </div>
-            </button>
-          </div>
-
-          <button type="button" id="offer-cta" class="cta-btn" style="max-width: none; margin-top: 24px;">
-            Empezar ahora · Plan anual
-          </button>
-          <p id="offer-notice" class="offer-notice" role="status"></p>
-
-          <p class="offer-fine">
-            Pago seguro. Recibes el acceso al instante en tu email. Cancela cuando quieras desde tu
-            cuenta. Garantía de 7 días: si no te gusta, te devolvemos tu dinero.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 13 · FAQ -->
-    <section class="section">
-      <div class="container">
-        <div class="faq-decorative" aria-hidden="true">
-          <img src="assets/09_agnus_dei_zurbaran.jpg" alt="Agnus Dei · Francisco de Zurbarán" class="faq-deco-img" loading="lazy" />
-        </div>
-        <h2 class="section-title text-center">Preguntas frecuentes</h2>
-        <div class="faq-list" id="faq-list">
-          <div class="card-parchment faq-item">
-            <button type="button" class="faq-q" aria-expanded="false"><span>¿Cuándo empieza el reto?</span><span class="faq-chevron">▾</span></button>
-            <div class="faq-a">El 30 de noviembre. Si llegas más tarde, empiezas el día que quieras: tienes todos los días anteriores disponibles.</div>
-          </div>
-          <div class="card-parchment faq-item">
-            <button type="button" class="faq-q" aria-expanded="false"><span>¿Cómo recibo el acceso?</span><span class="faq-chevron">▾</span></button>
-            <div class="faq-a">Justo después del pago te llega un email con tu enlace a Evangelio de Hoy. Lo abres en el móvil y lo añades a tu pantalla de inicio como una app.</div>
-          </div>
-          <div class="card-parchment faq-item">
-            <button type="button" class="faq-q" aria-expanded="false"><span>¿Tengo que descargar algo de la tienda?</span><span class="faq-chevron">▾</span></button>
-            <div class="faq-a">No. Funciona desde el navegador de tu móvil, en iPhone y Android, y se instala en un toque.</div>
-          </div>
-          <div class="card-parchment faq-item">
-            <button type="button" class="faq-q" aria-expanded="false"><span>¿Es católico?</span><span class="faq-chevron">▾</span></button>
-            <div class="faq-a">Sí. Seguimos el calendario litúrgico de la Iglesia: el Salmo y el Evangelio de la Misa de cada día. Texto bíblico de la Sagrada Biblia de Félix Torres Amat.</div>
-          </div>
-          <div class="card-parchment faq-item">
-            <button type="button" class="faq-q" aria-expanded="false"><span>¿Qué pasa después de Navidad?</span><span class="faq-chevron">▾</span></button>
-            <div class="faq-a">Sigues recibiendo cada día el Salmo y el Evangelio comentados, todo el año. El Reto de Adviento es solo el comienzo.</div>
-          </div>
-          <div class="card-parchment faq-item">
-            <button type="button" class="faq-q" aria-expanded="false"><span>¿Cómo cancelo?</span><span class="faq-chevron">▾</span></button>
-            <div class="faq-a">Cuando quieras, desde tu cuenta de pago, en dos clics. No hay permanencia. Y tienes 7 días de garantía para pedir la devolución.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 14 · FECHO EMMANUEL -->
-    <section class="closing">
-      <img src="assets/faixa_emmanuel.jpg" alt="Pueblo español de noche bajo la estrella de Belén" loading="lazy" class="closing-bg" />
-      <div class="closing-overlay" aria-hidden="true"></div>
-      <div class="container closing-inner">
-        <h2 class="closing-title script">Emmanuel</h2>
-        <p class="closing-text">Dios está con nosotros. Que esta sea la Navidad que vives de verdad.</p>
-        <div style="margin-top: 28px;">
-          <a href="#oferta" class="cta-btn">Empezar el Reto de Adviento</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-      <div class="container">
-        <p style="font-size: 14px; font-weight: 600;">
-          Evangelio <span class="script" style="font-size: 19px; color: var(--terracotta);">de Hoy</span>
-        </p>
-        <p class="footer-credit">Obras: Murillo, Velázquez, Zurbarán, El Greco · dominio público</p>
-      </div>
-    </footer>
-  </main>
-
-  <!-- BARRA FIXA INFERIOR -->
-  <div id="sticky-bar" class="sticky-bar">
-    <div class="sticky-bar-inner">
-      <p class="sticky-text">Reto de Adviento · desde 2,50 €/mes</p>
-      <a href="#oferta" class="sticky-cta">Empezar</a>
     </div>
-  </div>
+  </section>
+
+  <section class="plans" id="oferta">
+    <div class="wrap">
+      <h2>Empieza hoy</h2>
+      <p class="sub">Elige tu plan. Acceso inmediato por email.</p>
+      <a class="plan best go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">
+        <div><b>Anual</b><span class="tag">RECOMENDADO</span><small>Equivale a 2,50 € al mes · Ahorra un 50%</small></div>
+        <div class="price"><strong>29,99 €</strong><small>/año</small></div>
+      </a>
+      <a class="plan go" data-plan="mensual" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">
+        <div><b>Mensual</b><small>Cancela cuando quieras</small></div>
+        <div class="price"><strong>4,99 €</strong><small>/mes</small></div>
+      </a>
+      <a class="cta go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">Empezar ahora</a>
+      <div class="guarantee"><span>🛡️</span><div><b>Garantía de 7 días.</b> Si no te gusta, te devolvemos tu dinero. Sin preguntas.</div></div>
+      <p class="foot">Obras: Murillo, Velázquez, Zurbarán, El Greco · dominio público<br />© Evangelio de Hoy</p>
+    </div>
+  </section>
+
+  <div class="sticky"><div class="in"><p><b>Reto de Adviento</b><br />desde 2,50 €/mes</p><a class="go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">Empezar</a></div></div>
 
   <script>
     (function () {
+      /* Todos os botões vão direto ao checkout da Hotmart levando as UTMs. O InitiateCheckout oficial dispara no checkout da Hotmart; aqui só um evento próprio de clique, para não duplicar o IC. */
+      document.querySelectorAll("a.go").forEach(function (a) {
+        var q = location.search ? location.search.slice(1) : "";
+        if (q) a.href = a.href + (a.href.indexOf("?") > -1 ? "&" : "?") + q;
+        a.addEventListener("click", function () {
+          var anual = a.dataset.plan === "anual";
+          if (window.fbq) fbq("trackCustom", "CliqueCheckout", { plan: a.dataset.plan, value: anual ? 29.99 : 4.99, currency: "EUR" });
+        });
+      });
+            const row1 = [
+        { title: "Adviento", img: "assets/cards/adviento.jpg", art: true },
+        { title: "Evangelio de hoy", img: "assets/cards/evangelio.jpg", art: true },
+        { title: "Salmo 22", img: "assets/02_buen_pastor_murillo.jpg", pos: "45% 30%" },
+        { title: "Rosario", img: "assets/cards/rosario.jpg", art: true },
+        { title: "La Inmaculada", img: "assets/cards/inmaculada.jpg", art: true },
+        { title: "Virgen del Pilar", img: "assets/cards/virgen_del_pilar.jpg", art: true },
+        { title: "Novenas", img: "assets/cards/novenas.jpg", art: true },
+        { title: "Para dormir en paz", img: "assets/cards/para_dormir.jpg", art: true },
+        { title: "San José", img: "assets/cards/san_jose.jpg", art: true },
+        { title: "Ansiedad", img: "assets/cards/ansiedad_paz.jpg", art: true }
+      ];
 
-      /* Data do reto no topo (horário de Madri) */
-      (function () {
-        const el = document.getElementById("hero-date"); if (!el) return;
-        const hoy = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date());
-        if (hoy === "2026-11-30") el.innerHTML = "HOY, 30 DE NOVIEMBRE · <b>EMPIEZA EL RETO</b>";
-        else if (hoy > "2026-11-30" && hoy <= "2026-12-24") el.innerHTML = "EL RETO YA HA EMPEZADO · <b>ÚNETE HOY</b>";
-      })();
+      const row2 = [
+        { title: "Navidad", img: "assets/cards/navidad_belen.jpg", art: true },
+        { title: "Salmo del día", img: "assets/cards/salmo_del_dia.jpg", art: true },
+        { title: "Oración de la mañana", img: "assets/cards/oracion_manana.jpg", art: true },
+        { title: "Rosario guiado", img: "assets/05_virgen_rosario_murillo.jpg", pos: "center 25%" },
+        { title: "Camino de Santiago", img: "assets/cards/santiago_camino.jpg", art: true },
+        { title: "Santa Rita", img: "assets/cards/santa_rita.jpg", art: true },
+        { title: "Por mis hijos", img: "assets/cards/por_mis_hijos.jpg", art: true },
+        { title: "Volver a confesarte", img: "assets/cards/confesarse.jpg", art: true },
+        { title: "Ángel de la guarda", img: "assets/cards/angel_guarda.jpg", art: true },
+        { title: "Duelo", img: "assets/cards/duelo.jpg", art: true }
+      ];
 
+      const row3 = [
+        { title: "¿Qué te pasa hoy?", img: "assets/cards/que_te_pasa.jpg", art: true },
+        { title: "Salmo 22", img: "assets/cards/salmo22_pastor.jpg", art: true },
+        { title: "La Misa", img: "assets/cards/misa.jpg", art: true },
+        { title: "Rezar en familia", img: "assets/03_sagrada_familia_pajarito_murillo.jpg", pos: "center 25%" },
+        { title: "San Judas Tadeo", img: "assets/cards/san_judas_tadeo.jpg", art: true },
+        { title: "Salmo 90", img: "assets/cards/salmo90_proteccion.jpg", art: true },
+        { title: "Santo del día", img: "assets/cards/santo_del_dia.jpg", art: true },
+        { title: "San Antonio", img: "assets/cards/san_antonio.jpg", art: true },
+        { title: "Perdón", img: "assets/cards/culpa_perdon.jpg", art: true },
+        { title: "Tu racha", img: "assets/cards/racha_habito.jpg", art: true }
+      ];
+
+      function renderMarquee(containerId, items) {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        const tripled = items.concat(items).concat(items);
+        el.innerHTML = tripled.map((c) => {
+          if (c.img) {
+            return `<div class="m-card${c.art ? " m-card--art" : ""}">
+              <img src="${c.img}" alt="${c.title}" loading="lazy" class="m-card-img" style="object-position:${c.pos || "center"};" />
+              <div class="m-card-grad"></div>
+              <div class="m-card-caption">
+                <p class="m-card-script-title">${c.title}</p>
+              </div>
+            </div>`;
+          }
+          return `<div class="m-card m-card--solid m-card--${c.tone}">
+            <span class="m-card-tag">${c.tag}</span>
+            <p class="m-card-solid-title">${c.title}</p>
+          </div>`;
+        }).join("");
+      }
+
+      renderMarquee("marquee-row-1", row1);
+      renderMarquee("marquee-row-2", row2);
+      renderMarquee("marquee-row-3", row3);
       /* Mini-app do celular do topo (experimental, como no app de verdade) */
       (function () {
         const mini = document.getElementById("mini"); if (!mini) return;
@@ -1306,336 +660,6 @@
         mini.querySelectorAll(".ms-item").forEach(it => it.addEventListener("click", () => toast("Disponible en la app completa")));
         pinta();
       })();
-      /* 1 · Frase rotativa (cada 2 s con fade) */
-      const phrases = [
-        "tus prisas",
-        "tus preocupaciones",
-        "a tus hijos",
-        "lo que no te deja dormir",
-        "2 minutos de tu día"
-      ];
-      let phraseIdx = 0;
-      const phraseEl = document.getElementById("rotating-phrase");
-      setInterval(() => {
-        phraseEl.classList.add("is-fading");
-        setTimeout(() => {
-          phraseIdx = (phraseIdx + 1) % phrases.length;
-          phraseEl.textContent = phrases[phraseIdx];
-          phraseEl.classList.remove("is-fading");
-        }, 240);
-      }, 2000);
-
-      /* 2 · Carrusel infinito de cartões (3 linhas contínuas atrás do celular) */
-      const row1 = [
-        { title: "Adviento", img: "assets/cards/adviento.jpg", art: true },
-        { title: "Evangelio de hoy", img: "assets/cards/evangelio.jpg", art: true },
-        { title: "Salmo 22", img: "assets/02_buen_pastor_murillo.jpg", pos: "45% 30%" },
-        { title: "Rosario", img: "assets/cards/rosario.jpg", art: true },
-        { title: "La Inmaculada", img: "assets/cards/inmaculada.jpg", art: true },
-        { title: "Virgen del Pilar", img: "assets/cards/virgen_del_pilar.jpg", art: true },
-        { title: "Novenas", img: "assets/cards/novenas.jpg", art: true },
-        { title: "Para dormir en paz", img: "assets/cards/para_dormir.jpg", art: true },
-        { title: "San José", img: "assets/cards/san_jose.jpg", art: true },
-        { title: "Ansiedad", img: "assets/cards/ansiedad_paz.jpg", art: true }
-      ];
-
-      const row2 = [
-        { title: "Navidad", img: "assets/cards/navidad_belen.jpg", art: true },
-        { title: "Salmo del día", img: "assets/cards/salmo_del_dia.jpg", art: true },
-        { title: "Oración de la mañana", img: "assets/cards/oracion_manana.jpg", art: true },
-        { title: "Rosario guiado", img: "assets/05_virgen_rosario_murillo.jpg", pos: "center 25%" },
-        { title: "Camino de Santiago", img: "assets/cards/santiago_camino.jpg", art: true },
-        { title: "Santa Rita", img: "assets/cards/santa_rita.jpg", art: true },
-        { title: "Por mis hijos", img: "assets/cards/por_mis_hijos.jpg", art: true },
-        { title: "Volver a confesarte", img: "assets/cards/confesarse.jpg", art: true },
-        { title: "Ángel de la guarda", img: "assets/cards/angel_guarda.jpg", art: true },
-        { title: "Duelo", img: "assets/cards/duelo.jpg", art: true }
-      ];
-
-      const row3 = [
-        { title: "¿Qué te pasa hoy?", img: "assets/cards/que_te_pasa.jpg", art: true },
-        { title: "Salmo 22", img: "assets/cards/salmo22_pastor.jpg", art: true },
-        { title: "La Misa", img: "assets/cards/misa.jpg", art: true },
-        { title: "Rezar en familia", img: "assets/03_sagrada_familia_pajarito_murillo.jpg", pos: "center 25%" },
-        { title: "San Judas Tadeo", img: "assets/cards/san_judas_tadeo.jpg", art: true },
-        { title: "Salmo 90", img: "assets/cards/salmo90_proteccion.jpg", art: true },
-        { title: "Santo del día", img: "assets/cards/santo_del_dia.jpg", art: true },
-        { title: "San Antonio", img: "assets/cards/san_antonio.jpg", art: true },
-        { title: "Perdón", img: "assets/cards/culpa_perdon.jpg", art: true },
-        { title: "Tu racha", img: "assets/cards/racha_habito.jpg", art: true }
-      ];
-
-      function renderMarquee(containerId, items) {
-        const el = document.getElementById(containerId);
-        if (!el) return;
-        const tripled = items.concat(items).concat(items);
-        el.innerHTML = doubled = tripled.map((c) => {
-          if (c.img) {
-            return `<div class="m-card${c.art ? " m-card--art" : ""}">
-              <img src="${c.img}" alt="${c.title}" loading="lazy" class="m-card-img" style="object-position:${c.pos || "center"};" />
-              <div class="m-card-grad"></div>
-              <div class="m-card-caption">
-                <p class="m-card-script-title">${c.title}</p>
-              </div>
-            </div>`;
-          }
-          return `<div class="m-card m-card--solid m-card--${c.tone}">
-            <span class="m-card-tag">${c.tag}</span>
-            <p class="m-card-solid-title">${c.title}</p>
-          </div>`;
-        }).join("");
-      }
-
-      renderMarquee("marquee-row-1", row1);
-      renderMarquee("marquee-row-2", row2);
-      renderMarquee("marquee-row-3", row3);
-      /* 3 · Demos interactivas (abas + emoções + sequência + rotina) */
-      document.querySelectorAll(".demo-tab").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const target = btn.dataset.tab;
-          document.querySelectorAll(".demo-tab").forEach((b) => {
-            const active = b === btn;
-            b.classList.toggle("is-active", active);
-            b.setAttribute("aria-selected", String(active));
-          });
-          document.querySelectorAll(".demo-panel").forEach((p) => {
-            p.classList.toggle("is-active", p.id === "panel-" + target);
-          });
-        });
-      });
-
-      const moods = [
-        {
-          id: "ansiedad", label: "Ansiedad", psalm: "Salmo 22",
-          verse: "«El Señor es mi pastor, nada me faltará; en prados verdes me hace reposar.»",
-          note: "Respira despacio. No tienes que resolver mañana hoy.",
-          prayer: "Señor, aquieta mi corazón y guíame paso a paso. Amén."
-        },
-        {
-          id: "miedo", label: "Miedo", psalm: "Salmo 26",
-          verse: "«El Señor es mi luz y mi salvación, ¿a quién temeré?»",
-          note: "La fe no borra el miedo al instante; te acompaña en medio de él.",
-          prayer: "Señor, quédate conmigo en esto que hoy me supera. Amén."
-        },
-        {
-          id: "dormir", label: "No puedo dormir", psalm: "Salmo 4",
-          verse: "«En paz me acuesto y en seguida me duermo, porque tú solo, Señor, me haces vivir tranquilo.»",
-          note: "Antes de dormir, deja en manos de Dios lo que no puedes resolver esta noche.",
-          prayer: "Señor, te dejo mis preocupaciones de hoy. Cuida de mí y de los míos. Amén."
-        },
-        {
-          id: "hijos", label: "Por mis hijos", psalm: "Salmo 126",
-          verse: "«Si el Señor no construye la casa, en vano se cansan los albañiles.»",
-          note: "Haces todo lo posible por tus hijos. Este salmo te recuerda que Dios también los cuida.",
-          prayer: "Señor, te confío a mis hijos. Guárdalos donde yo no llego. Amén."
-        },
-        {
-          id: "duelo", label: "Duelo", psalm: "Salmo 33",
-          verse: "«El Señor está cerca de los atribulados, salva a los abatidos.»",
-          note: "No necesitas fingir fuerza delante de Dios. Él escucha también tus lágrimas.",
-          prayer: "Señor, abraza mi dolor y guarda en tu paz a quien tanto quiero. Amén."
-        }
-      ];
-
-      const chipsEl = document.getElementById("mood-chips");
-      function selectMood(id) {
-        const m = moods.find((x) => x.id === id) || moods[0];
-        chipsEl.innerHTML = moods.map((x) =>
-          `<button type="button" class="mood-chip ${x.id === m.id ? "is-active" : ""}" data-mood="${x.id}">${x.label}</button>`
-        ).join("");
-        chipsEl.querySelectorAll(".mood-chip").forEach((b) => {
-          b.addEventListener("click", () => selectMood(b.dataset.mood));
-        });
-        document.getElementById("psalm-meta").textContent = `${m.label} · ${m.psalm}`;
-        document.getElementById("psalm-verse").textContent = m.verse;
-        document.getElementById("psalm-note").textContent = m.note;
-        document.getElementById("psalm-prayer").textContent = m.prayer;
-      }
-      selectMood("ansiedad");
-
-      const weekDays = [
-        { k: "L", l: "Lun", d: true }, { k: "M", l: "Mar", d: true }, { k: "X", l: "Mié", d: true },
-        { k: "J", l: "Jue", d: false }, { k: "V", l: "Vie", d: false }, { k: "S", l: "Sáb", d: false }, { k: "D", l: "Dom", d: false }
-      ];
-      let todayDone = false;
-      function renderStreak() {
-        const count = todayDone ? 4 : 3;
-        document.getElementById("streak-num").textContent = String(count);
-        document.getElementById("streak-label").textContent = `Racha actual · ${count} días`;
-        const btn = document.getElementById("streak-toggle");
-        btn.textContent = todayDone ? "Oración de hoy marcada ✓" : "Marcar mi oración de hoy";
-        btn.classList.toggle("is-done", todayDone);
-        document.getElementById("week-strip").innerHTML = weekDays.map((day, i) => {
-          const done = day.d || (i === 3 && todayDone);
-          return `<div><span style="font-size:10px;color:var(--muted);">${day.l}</span><span class="day-pill ${done ? "is-done" : ""}">${done ? "✓" : day.k}</span></div>`;
-        }).join("");
-      }
-      document.getElementById("streak-toggle").addEventListener("click", () => {
-        todayDone = !todayDone;
-        renderStreak();
-      });
-      renderStreak();
-
-      document.querySelectorAll(".routine-row").forEach((row) => {
-        row.addEventListener("click", () => {
-          const on = row.classList.toggle("is-on");
-          row.setAttribute("aria-pressed", String(on));
-        });
-      });
-
-      /* 4 · Selector de planes */
-      let selectedPlan = "anual";
-      const offerCta = document.getElementById("offer-cta");
-      const offerNotice = document.getElementById("offer-notice");
-      document.querySelectorAll(".plan-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          selectedPlan = btn.dataset.plan;
-          document.querySelectorAll(".plan-btn").forEach((b) => {
-            const active = b === btn;
-            b.classList.toggle("is-selected", active);
-            b.setAttribute("aria-checked", String(active));
-          });
-          offerCta.textContent = selectedPlan === "anual"
-            ? "Empezar ahora · Plan anual"
-            : "Empezar ahora · Plan mensual";
-          offerNotice.classList.remove("is-visible");
-        });
-      });
-      /* Links de checkout da Hotmart: trocar pelos reais */
-      const CHECKOUT = {
-        anual: "https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10",
-        mensual: "https://pay.hotmart.com/M108749441P?checkoutMode=10"
-      };
-      offerCta.addEventListener("click", () => {
-        const url = CHECKOUT[selectedPlan];
-        if (window.fbq) fbq("track", "InitiateCheckout", { value: selectedPlan === "anual" ? 29.99 : 4.99, currency: "EUR", content_name: "Evangelio de Hoy " + selectedPlan });
-        if (url.indexOf("{{") === 0) {
-          offerNotice.textContent = "Falta poner el enlace de pago de la Hotmart.";
-          offerNotice.classList.add("is-visible");
-          return;
-        }
-        const q = location.search ? (url.indexOf("?") > -1 ? "&" : "?") + location.search.slice(1) : "";
-        setTimeout(() => { location.href = url + q; }, 250);
-      });
-
-      /* 5 · Acordeón FAQ */
-      document.querySelectorAll(".faq-q").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const item = btn.parentElement;
-          const willOpen = !item.classList.contains("is-open");
-          document.querySelectorAll(".faq-item").forEach((el) => {
-            el.classList.remove("is-open");
-            el.querySelector(".faq-q").setAttribute("aria-expanded", "false");
-          });
-          if (willOpen) {
-            item.classList.add("is-open");
-            btn.setAttribute("aria-expanded", "true");
-          }
-        });
-      });
-
-      /* 6 · Barra fija inferior al salir del Hero */
-      const heroEl = document.getElementById("hero");
-      const stickyBar = document.getElementById("sticky-bar");
-      if ("IntersectionObserver" in window && heroEl) {
-        new IntersectionObserver((entries) => {
-          const entry = entries[0];
-          if (entry) stickyBar.classList.toggle("is-visible", !entry.isIntersecting);
-        }, { threshold: 0.1 }).observe(heroEl);
-      }
-    
-      /* Animação suave de bolinhas / neve na Hero (idêntica ao Hallow original) */
-      function initSnow(canvasEl, densityMultiplier = 1) {
-        if (!canvasEl) return;
-        const ctx = canvasEl.getContext("2d");
-        let particles = [];
-        let width = 0;
-        let height = 0;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        let active = true;
-        let lastTime = 0;
-        const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-        function resize() {
-          const rect = canvasEl.getBoundingClientRect();
-          width = rect.width;
-          height = rect.height;
-          canvasEl.width = Math.round(width * dpr);
-          canvasEl.height = Math.round(height * dpr);
-          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-          const count = Math.round((width * height) / 8500 * densityMultiplier);
-          particles = [];
-          for (let i = 0; i < count; i++) {
-            particles.push(createParticle(true));
-          }
-        }
-
-        function createParticle(randomY) {
-          const depth = Math.random();
-          return {
-            x: Math.random() * width,
-            y: randomY ? Math.random() * height : -8,
-            z: depth,
-            r: 0.9 + depth * depth * 2.8,
-            v: 14 + depth * 32,
-            fase: Math.random() * 6.28,
-            bal: 6 + depth * 14,
-            a: 0.35 + depth * 0.55
-          };
-        }
-
-        function animate(time) {
-          if (!active) return;
-          const dt = Math.min(0.05, (time - (lastTime || time)) / 1000);
-          lastTime = time;
-          ctx.clearRect(0, 0, width, height);
-
-          for (let i = 0; i < particles.length; i++) {
-            const p = particles[i];
-            p.y += p.v * dt;
-            p.fase += dt * (0.6 + p.z * 0.5);
-            const px = p.x + Math.sin(p.fase) * p.bal;
-
-            if (p.y > height + 8) {
-              particles[i] = createParticle(false);
-              continue;
-            }
-
-            ctx.globalAlpha = p.a;
-            ctx.beginPath();
-            ctx.arc(px, p.y, p.r, 0, 6.283);
-            ctx.fillStyle = "#ffffff";
-            ctx.fill();
-          }
-          requestAnimationFrame(animate);
-        }
-
-        resize();
-        window.addEventListener("resize", resize);
-
-        if (prefersReducedMotion) {
-          animate(0);
-          active = false;
-          return;
-        }
-
-        if ("IntersectionObserver" in window) {
-          new IntersectionObserver((entries) => {
-            const isVisible = entries[0].isIntersecting;
-            if (isVisible && !active) {
-              active = true;
-              lastTime = 0;
-              requestAnimationFrame(animate);
-            } else if (!isVisible) {
-              active = false;
-            }
-          }).observe(canvasEl);
-        }
-
-        requestAnimationFrame(animate);
-      }
-
-      initSnow(document.getElementById("neve"), window.innerWidth < 700 ? 1 : 1.3);
 
     })();
   </script>

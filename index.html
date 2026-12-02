@@ -547,7 +547,7 @@
     (function () {
       /* Todos os botões vão direto ao checkout da Hotmart levando as UTMs. O InitiateCheckout oficial dispara no checkout da Hotmart; aqui só um evento próprio de clique, para não duplicar o IC. */
       /* Link da oferta de teste (7 dias por 1 €). Enquanto não existir, os botões do teste vão para o mensal. */
-      var PRUEBA = "{{CHECKOUT_PRUEBA}}";
+      var PRUEBA = "https://pay.hotmart.com/M108749441P?off=hwjmcrrx&checkoutMode=10";
       if (PRUEBA.indexOf("{{") !== 0) document.querySelectorAll('a.go[data-plan="prueba"]').forEach(function (a) { a.href = PRUEBA; });
       document.querySelectorAll("a.go").forEach(function (a) {
         var q = location.search ? location.search.slice(1) : "";

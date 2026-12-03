@@ -185,6 +185,23 @@
     .mini-nav .iphone-nav-active { color: var(--terracotta); }
     .ms-toast { position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 11px; padding: 7px 12px; border-radius: 10px; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; z-index: 5; }
     .ms-toast.show { opacity: 1; }
+    /* áudio guiado no mini-app (igual ao app) */
+    .ms-play { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-top: 12px; border: 0; border-radius: 30px; background: rgba(255,248,236,.96); color: var(--ink); font: 700 13px var(--font-sans); padding: 7px 14px 7px 7px; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.3); }
+    .ms-play i { font-style: normal; position: relative; width: 28px; height: 28px; border-radius: 50%; background: var(--terracotta); color: #fff; display: grid; place-items: center; font-size: 11px; padding-left: 2px; }
+    .ms-play i::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--terracotta); animation: ms-pulse 1.6s ease-out infinite; }
+    .ms-play.tocando i::after { display: none; }
+    @keyframes ms-pulse { from { transform: scale(.85); opacity: .9; } to { transform: scale(1.5); opacity: 0; } }
+    .ms-play small { font-weight: 500; color: var(--muted); font-size: 12px; }
+    .ms-player { position: absolute; left: 0; right: 0; bottom: 44px; z-index: 4; display: none; align-items: center; gap: 9px; padding: 8px 10px; background: var(--ink); color: #fff; }
+    .ms-player.on { display: flex; }
+    .mini.oyendo .ms { padding-bottom: 70px; }
+    .ms-pp { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--terracotta); color: #fff; font-size: 13px; cursor: pointer; }
+    .ms-pinfo { flex: 1; min-width: 0; }
+    .ms-pinfo b { display: block; font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ms-pbar { height: 12px; display: flex; align-items: center; cursor: pointer; background: linear-gradient(rgba(255,255,255,.25),rgba(255,255,255,.25)) center/100% 3px no-repeat; }
+    .ms-pbar i { display: block; height: 3px; width: 0; background: var(--gold); border-radius: 2px; }
+    .ms-pinfo small { font-size: 9.5px; opacity: .7; }
+    .ms-px { flex: none; border: 0; background: none; color: #fff; opacity: .6; font-size: 14px; cursor: pointer; padding: 4px; }
 
     .showcase-stage {
       position: relative;
@@ -398,6 +415,7 @@
                     <p class="script ms-big">Hoy</p>
                     <p class="ms-small">Lunes 30 de noviembre · San Andrés</p>
                     <p class="ms-tiny">Salmo 18, 5 · Mateo 4, 18-22</p>
+                    <button type="button" class="ms-play" id="mini-play"><i>▶</i>Escuchar <small>· 4 min</small></button>
                     <p class="ms-hint">↑ Desliza · 2 minutos</p>
                   </section>
                   <section class="ms ms-cream">
@@ -465,6 +483,12 @@
               <button type="button" data-go="pasa">¿Qué pasa?</button>
               <button type="button" data-go="rezar">Rezar</button>
               <button type="button" data-go="yo">Yo</button>
+            </div>
+            <div class="ms-player" id="mini-player">
+              <button type="button" class="ms-pp" id="mini-pp" aria-label="Reproducir">▶</button>
+              <div class="ms-pinfo"><b>Día 1 · Mateo 4, 18-22</b><div class="ms-pbar" id="mini-pbar"><i id="mini-prog"></i></div><small><span id="mini-cur">0:00</span> / <span id="mini-dur">3:36</span></small></div>
+              <button type="button" class="ms-px" id="mini-px" aria-label="Cerrar">✕</button>
+              <audio id="mini-aud" preload="none" src="https://arquitetodigital.github.io/app/audio/dia01.mp3"></audio>
             </div>
             <div class="ms-toast" id="mini-toast"></div>
           </div>
@@ -665,6 +689,19 @@
           ps.hidden = false; emos.hidden = true;
         });
         ps.addEventListener("click", (ev) => { if (ev.target.closest(".ms-back")) { ps.hidden = true; emos.hidden = false; } });
+        // áudio guiado do dia 1 (o navegador só deixa tocar com som depois de um toque)
+        const aud = document.getElementById("mini-aud"), pl = document.getElementById("mini-player"), pp = document.getElementById("mini-pp"), bt = document.getElementById("mini-play");
+        const mmss = s => isFinite(s) ? Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0") : "0:00";
+        const tocar = () => { pl.classList.add("on"); mini.classList.add("oyendo"); aud.play().catch(() => {}); };
+        bt.addEventListener("click", () => aud.paused ? tocar() : aud.pause());
+        pp.addEventListener("click", () => aud.paused ? tocar() : aud.pause());
+        aud.addEventListener("play", () => { pp.textContent = "❚❚"; bt.classList.add("tocando"); bt.firstChild.textContent = "❚❚"; if (typeof fbq === "function" && !aud._ev) { aud._ev = 1; fbq("trackCustom", "OuviuAudio"); } });
+        aud.addEventListener("pause", () => { pp.textContent = "▶"; bt.classList.remove("tocando"); bt.firstChild.textContent = "▶"; });
+        aud.addEventListener("loadedmetadata", () => document.getElementById("mini-dur").textContent = mmss(aud.duration));
+        aud.addEventListener("timeupdate", () => { document.getElementById("mini-cur").textContent = mmss(aud.currentTime); document.getElementById("mini-prog").style.width = (aud.duration ? aud.currentTime / aud.duration * 100 : 0) + "%"; });
+        document.getElementById("mini-pbar").addEventListener("click", e => { const r = e.currentTarget.getBoundingClientRect(); if (aud.duration) aud.currentTime = (e.clientX - r.left) / r.width * aud.duration; });
+        aud.addEventListener("ended", () => { hecho = true; const a = document.getElementById("mini-amen"); a.classList.add("done"); a.textContent = "Rezado ✓"; pinta(); toast("¡Día 1 completado! 🔥"); });
+        document.getElementById("mini-px").addEventListener("click", () => { aud.pause(); pl.classList.remove("on"); mini.classList.remove("oyendo"); });
         mini.querySelectorAll(".ms-item").forEach(it => it.addEventListener("click", () => toast("Disponible en la app completa")));
         pinta();
       })();

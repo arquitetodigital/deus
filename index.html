@@ -388,6 +388,36 @@
     .guarantee span { font-size: 28px; }
     .foot { text-align: center; font-size: 12px; color: var(--muted); padding: 18px 0 0; }
 
+    /* AJUSTES 03/12: faixa do dia, dor, o que recebe, selo, corte do áudio */
+    .dia-faixa { margin: 14px auto 0; max-width: 420px; padding: 9px 14px; border-radius: 12px; background: #fff3d6; border: 1px solid #ecd28f; font-size: 14px; line-height: 1.35; color: var(--ink); }
+    .dia-faixa b { color: var(--terracotta); }
+    .dolor { margin: 30px auto 0; max-width: 520px; padding: 26px 22px; background: var(--card); border: 1px solid var(--border); border-radius: 22px; }
+    .dolor h2 { font-family: var(--caixa); font-weight: 700; font-size: 26px; text-align: center; margin: 0 0 12px; }
+    .dolor ul { list-style: none; padding: 0; margin: 0; }
+    .dolor li { position: relative; padding: 9px 0 9px 30px; font-size: 16px; border-top: 1px dashed var(--border); }
+    .dolor li:first-child { border-top: 0; }
+    .dolor li::before { content: "✗"; position: absolute; left: 4px; top: 9px; color: var(--terracotta); font-weight: 800; }
+    .dolor .fecha { margin: 14px 0 0; text-align: center; font-size: 17px; }
+    .dolor .fecha b { color: var(--terracotta); }
+    .recibes { margin: 0 0 18px; padding: 22px 20px; background: var(--card); border: 2px solid var(--terracotta); border-radius: 22px; }
+    .recibes h2 { margin: 0 0 10px !important; font-size: 23px !important; }
+    .recibes ul { list-style: none; padding: 0; margin: 0; }
+    .recibes li { position: relative; padding: 7px 0 7px 28px; font-size: 15.5px; }
+    .recibes li::before { content: "✓"; position: absolute; left: 4px; color: var(--olive); font-weight: 800; }
+    .otros { text-align: center; font-size: 14px; color: var(--muted); margin: 14px 0 0; }
+    .otros a { color: var(--ink); font-weight: 700; }
+    .selo-box { display: flex; gap: 14px; align-items: center; margin-top: 20px; padding: 16px; border-radius: 18px; background: var(--secondary); }
+    .selo-box img { width: 104px; height: 104px; flex-shrink: 0; }
+    .selo-box b { display: block; font-size: 18px; margin-bottom: 4px; }
+    .selo-box p { margin: 0; font-size: 14.5px; line-height: 1.4; }
+    .ms-fim { position: absolute; inset: 0; z-index: 7; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 22px 16px; background: rgba(12,16,24,.9); text-align: center; color: #fff; }
+    .mini:has(.ms-fim.on) .ms-player { visibility: hidden; }
+    .ms-fim.on { display: flex; }
+    .ms-fim .f1 { font: 800 20px/1.15 var(--font-sans); margin: 0; }
+    .ms-fim .f2 { font: 500 14px/1.35 var(--font-sans); margin: 0; opacity: .92; }
+    .ms-fim a { display: block; width: 100%; margin-top: 6px; padding: 14px 10px; border-radius: 999px; background: var(--terracotta); color: #fff; font: 800 16px var(--font-sans); white-space: nowrap; text-decoration: none; animation: ms-bate 1.4s ease-in-out infinite; }
+    .ms-fim button { border: 0; background: none; color: #fff; font: 600 12px var(--font-sans); text-decoration: underline; opacity: .8; cursor: pointer; }
+
     /* BARRA FIXA */
     .sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
       background: rgba(253,251,244,.96); border-top: 1px solid var(--border); backdrop-filter: blur(8px); }
@@ -404,7 +434,8 @@
       <h1>El Salmo y el Evangelio de cada día, <span class="script">en 2 minutos</span></h1>
       <p class="lead">Explicados con palabras sencillas, con una oración corta y un propósito para vivirlo. Prepara tu corazón para la Navidad.</p>
       <a class="cta go" data-plan="prueba" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">Pruébalo 7 días por solo 1 €</a>
-      <p class="cta-note"><b>Empieza hoy el Reto de Adviento.</b> Después, 4,99 €/mes · Cancela cuando quieras antes del día 7 y no pagas nada más.</p>
+      <p class="cta-note"><b>Acceso inmediato · Sin permanencia · Cancela cuando quieras</b></p>
+      <p class="dia-faixa" id="dia-faixa"><b>El Adviento ya empezó.</b> Todavía estás a tiempo: los días anteriores te esperan en la app.</p>
     </div>
   </section>
 
@@ -426,8 +457,8 @@
               <div class="mini-view is-on" data-view="hoy">
                 <div class="mini-feed" id="mini-feed">
                   <section class="ms ms-cover" style="background-image:linear-gradient(180deg,rgba(18,22,30,.05) 30%,rgba(18,22,30,.82)),url('assets/cards/adviento.jpg')">
-                    <p class="ms-kicker">RETO DE ADVIENTO · DÍA 1 DE 25</p>
-                    <p class="script ms-big">Hoy</p>
+                    <p class="ms-kicker">RETO DE ADVIENTO · EJEMPLO</p>
+                    <p class="script ms-big">Día 1</p>
                     <p class="ms-small">Lunes 30 de noviembre · San Andrés</p>
                     <p class="ms-tiny">Salmo 18, 5 · Mateo 4, 18-22</p>
                     <button type="button" class="ms-play" id="mini-play"><i>▶</i>Escuchar <small>· 4 min</small></button>
@@ -503,10 +534,16 @@
               <div class="ms-alerta-box">
                 <div class="ms-alerta-icone">🔊</div>
                 <p class="t1">Escucha la oración de hoy</p>
-                <p class="t2">Toca aquí para activar el sonido · 4 min</p>
+                <p class="t2">Toca aquí para activar el sonido</p>
                 <div class="ms-ondas"><i></i><i></i><i></i><i></i><i></i></div>
               </div>
               <button type="button" class="ms-alerta-ler" id="mini-ler">o desliza para leer</button>
+            </div>
+            <div class="ms-fim" id="mini-fim">
+              <p class="f1">¿Te ha gustado? 🙏</p>
+              <p class="f2">Escucha la oración completa cada día, con el Evangelio explicado y tu propósito.</p>
+              <a class="go" data-plan="prueba" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">7 días por solo 1 €</a>
+              <button type="button" id="mini-fim-x">Seguir mirando la app</button>
             </div>
             <div class="ms-player" id="mini-player">
               <button type="button" class="ms-pp" id="mini-pp" aria-label="Reproducir">▶</button>
@@ -519,6 +556,18 @@
         </div>
   </section>
   <p class="stage-cap">Pruébalo aquí: desliza hacia arriba y toca las pestañas.</p>
+
+  <section class="wrap">
+    <div class="dolor">
+      <h2>¿Te suena?</h2>
+      <ul>
+        <li>Escuchas el Evangelio en Misa y a los cinco minutos ya no recuerdas de qué hablaba.</li>
+        <li>Quieres rezar cada día, pero no sabes por dónde empezar y lo vas dejando.</li>
+        <li>Llega la Navidad y sientes que se te pasó sin Dios, entre compras y prisas.</li>
+      </ul>
+      <p class="fecha">No es falta de fe. <b>Es que nadie te lo explicó en 2 minutos.</b></p>
+    </div>
+  </section>
 
   <section class="solo">
     <div class="wrap">
@@ -569,22 +618,24 @@
 
   <section class="plans" id="oferta">
     <div class="wrap">
-      <h2>Empieza hoy</h2>
-      <p class="sub">Elige cómo quieres empezar. Acceso inmediato por email.</p>
+      <div class="recibes">
+        <h2>Todo lo que recibes por 1 €</h2>
+        <ul>
+          <li>El Salmo y el Evangelio de cada día, explicados en 2 minutos</li>
+          <li>Un audio guiado cada día para rezar (unos 4 minutos)</li>
+          <li>Una oración corta y un propósito para vivirlo</li>
+          <li>«¿Qué te pasa hoy?»: el Salmo y la oración para cada momento</li>
+          <li>Novenas, el Rosario guiado, el santo del día y una oración para dormir</li>
+          <li>3 regalos de Navidad para imprimir en familia</li>
+        </ul>
+      </div>
       <a class="plan best go" data-plan="prueba" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">
-        <div><b>Prueba 7 días</b><span class="tag">PARA EMPEZAR</span><small>Después, 4,99 €/mes. Cancela antes del día 7 y no pagas nada más.</small></div>
+        <div><b>Prueba 7 días</b><span class="tag">ACCESO INMEDIATO</span><small>Después, 4,99 €/mes. Cancela antes del día 7 y no pagas nada más.</small></div>
         <div class="price"><strong>1 €</strong><small>/7 días</small></div>
       </a>
-      <a class="plan go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">
-        <div><b>Anual</b><span class="tag">AHORRA 50%</span><small>Equivale a 2,50 € al mes</small></div>
-        <div class="price"><strong>29,99 €</strong><small>/año</small></div>
-      </a>
-      <a class="plan go" data-plan="mensual" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">
-        <div><b>Mensual</b><small>Cancela cuando quieras</small></div>
-        <div class="price"><strong>4,99 €</strong><small>/mes</small></div>
-      </a>
       <a class="cta go" data-plan="prueba" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">Empezar mi prueba por 1 €</a>
-      <div class="guarantee"><span>🛡️</span><div><b>Sin riesgo.</b> En la prueba, cancela antes del día 7 y no pagas nada más. En los planes mensual y anual, garantía de 7 días: si no te gusta, te devolvemos tu dinero.</div></div>
+      <div class="selo-box"><img src="assets/selo_garantia.webp" alt="Garantía 7 días" loading="lazy" /><div><b>Sin riesgo</b><p>En la prueba, cancela antes del día 7 y no pagas nada más. Sin permanencia: cancelas cuando quieras.</p></div></div>
+      <p class="otros">¿Prefieres un plan? <a class="go" data-plan="anual" href="https://pay.hotmart.com/M108749441P?off=viuui10y&checkoutMode=10">Anual 29,99 €</a> (2,50 €/mes, garantía de 7 días) · <a class="go" data-plan="mensual" href="https://pay.hotmart.com/M108749441P?checkoutMode=10">Mensual 4,99 €</a></p>
       <p class="foot">Obras: Murillo, Velázquez, Zurbarán, El Greco · dominio público<br />© Evangelio de Hoy</p>
     </div>
   </section>
@@ -729,10 +780,21 @@
         aud.addEventListener("loadedmetadata", () => document.getElementById("mini-dur").textContent = mmss(aud.duration));
         aud.addEventListener("timeupdate", () => { document.getElementById("mini-cur").textContent = mmss(aud.currentTime); document.getElementById("mini-prog").style.width = (aud.duration ? aud.currentTime / aud.duration * 100 : 0) + "%"; });
         document.getElementById("mini-pbar").addEventListener("click", e => { const r = e.currentTarget.getBoundingClientRect(); if (aud.duration) aud.currentTime = (e.clientX - r.left) / r.width * aud.duration; });
+        const fim = document.getElementById("mini-fim"), CORTE = 30;
+        const corta = () => { aud.pause(); fim.classList.add("on"); if (typeof fbq === "function" && !fim._ev) { fim._ev = 1; fbq("trackCustom", "OuviuAmostra"); } };
+        aud.addEventListener("timeupdate", () => { if (aud.currentTime >= CORTE) corta(); });
+        aud.addEventListener("play", () => { if (aud.currentTime >= CORTE) corta(); });
+        document.getElementById("mini-fim-x").addEventListener("click", () => { fim.classList.remove("on"); pl.classList.remove("on"); mini.classList.remove("oyendo"); });
         aud.addEventListener("ended", () => { hecho = true; const a = document.getElementById("mini-amen"); a.classList.add("done"); a.textContent = "Rezado ✓"; pinta(); toast("¡Día 1 completado! 🔥"); });
         document.getElementById("mini-px").addEventListener("click", () => { aud.pause(); pl.classList.remove("on"); mini.classList.remove("oyendo"); });
         mini.querySelectorAll(".ms-item").forEach(it => it.addEventListener("click", () => toast("Disponible en la app completa")));
         pinta();
+        // faixa com o dia real do Advento (data de Madri)
+        try {
+          const hoje = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Madrid" }));
+          const n = Math.floor((new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate()) - new Date(2026, 10, 30)) / 864e5) + 1;
+          if (n >= 2 && n <= 25) document.getElementById("dia-faixa").innerHTML = `<b>El Adviento ya empezó: hoy es el día ${n} de 25.</b> Todavía estás a tiempo: los días anteriores te esperan en la app.`;
+        } catch (e) {}
       })();
 
     })();

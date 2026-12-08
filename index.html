@@ -320,12 +320,31 @@
           <li>Lista de estambres y gramos de cada color para todo el nacimiento</li>
           <li>Cada figura también en PDF para imprimir</li>
         </ul>
+        <div class="card" style="background:#fff6df;border:2px solid #edd39a;margin:0 0 12px">
+          <p style="margin:0 0 10px;font-weight:900;color:#7a2e2e;font-size:20px;text-align:center">🎁 Y además, 4 bonos de regalo</p>
+          <div style="background:#fff;border:2px solid #edd39a;border-radius:14px;overflow:hidden;margin:0 0 12px">
+            <img src="img/bono-1.webp" alt="Bono 1: 10 adornos navideños para tu árbol" loading="lazy" style="width:100%;display:block" />
+            <p style="margin:0;padding:10px 14px 12px"><b style="color:#7a2e2e">Bono 1 · 10 adornos navideños para tu árbol</b><br>Flor de Nochebuena, esfera, bastón, campana, arbolito, gorrito de Santa y más.</p>
+          </div>
+          <div style="background:#fff;border:2px solid #edd39a;border-radius:14px;overflow:hidden;margin:0 0 12px">
+            <img src="img/bono-2.webp" alt="Bono 2: Ropón y cobijita para tu Niño Dios" loading="lazy" style="width:100%;display:block" />
+            <p style="margin:0;padding:10px 14px 12px"><b style="color:#7a2e2e">Bono 2 · Ropón y cobijita para tu Niño Dios</b><br>A la medida de tu Niño, mida lo que mida, para Nochebuena y la Candelaria.</p>
+          </div>
+          <div style="background:#fff;border:2px solid #edd39a;border-radius:14px;overflow:hidden;margin:0 0 12px">
+            <img src="img/bono-3.webp" alt="Bono 3: Fondo imprimible de Belén" loading="lazy" style="width:100%;display:block" />
+            <p style="margin:0;padding:10px 14px 12px"><b style="color:#7a2e2e">Bono 3 · Fondo imprimible de Belén</b><br>Un cielo estrellado para poner detrás, y la guía para montar tu nacimiento.</p>
+          </div>
+          <div style="background:#fff;border:2px solid #edd39a;border-radius:14px;overflow:hidden;margin:0 0 12px">
+            <img src="img/bono-4.webp" alt="Bono 4: Etiquetas, tarjetas y cuánto cobrar" loading="lazy" style="width:100%;display:block" />
+            <p style="margin:0;padding:10px 14px 12px"><b style="color:#7a2e2e">Bono 4 · Etiquetas, tarjetas y cuánto cobrar</b><br>Para regalar o vender las figuras que tejas.</p>
+          </div>
+        </div>
         <img class="foto" src="img/oferta.webp" alt="Mi Nacimiento a Crochet en el celular y en PDF" loading="lazy" onerror="this.remove()" />
         <p style="margin:6px 0 4px;font-weight:800">Mira por dentro · desliza →</p>
         <div class="strip pags"><figure><img src="img/pag-maria-prepara.webp" alt="La Virgen María: materiales y piezas" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>La Virgen María: materiales y piezas</figcaption></figure><figure><img src="img/pag-maria-vueltas.webp" alt="María, vuelta a vuelta" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>María, vuelta a vuelta</figcaption></figure><figure><img src="img/pag-nino-cuna.webp" alt="El Niño y su cuna" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>El Niño y su cuna</figcaption></figure><figure><img src="img/pag-portal.webp" alt="El portal, pieza a pieza" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>El portal, pieza a pieza</figcaption></figure><figure><img src="img/pag-escala.webp" alt="Guía de escala: todas encajan" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>Guía de escala: todas encajan</figcaption></figure><figure><img src="img/pag-hilos.webp" alt="Tu lista de estambres" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>Tu lista de estambres</figcaption></figure><figure><img src="img/pag-plan.webp" alt="Tu plan hasta Nochebuena" loading="lazy" onerror="this.parentNode.remove()" /><figcaption>Tu plan hasta Nochebuena</figcaption></figure></div>
         <div class="card" style="background:#fbf5ea;margin:0 0 12px">
           <p style="margin:0 0 8px;font-weight:900">Echa la cuenta</p>
-          <div class="cuenta"><span>Figuras de la colección</span><b>más de 30</b><span>Cuadernos en PDF</span><b>5</b><span>Guía de escala, lista de estambres y plan</span><b>incluidos</b><span>Un solo pago</span><b>MX$197</b><span>Cada figura te sale a menos de</span><b>MX$7</b></div>
+          <div class="cuenta"><span>Figuras de la colección</span><b>más de 30</b><span>Cuadernos en PDF</span><b>5</b><span>Guía de escala, lista de estambres y plan</span><b>incluidos</b><span>Bonos de regalo</span><b>4</b><span>Un solo pago</span><b>MX$197</b><span>Cada figura te sale a menos de</span><b>MX$7</b></div>
         </div>
         <div class="precio">
           <div class="v1">MX$197</div>
@@ -406,7 +425,7 @@
     document.getElementById("barra").style.width = Math.round(n / TOTAL * 100) + "%";
     window.scrollTo(0, 0);
     if (n === 9) carrega();
-    if (n === 10) { resultado(); document.getElementById("fija").classList.add("on"); px("ViewContent"); }
+    if (n === 10) { resultado(); document.getElementById("fija").classList.add("on"); px("ViewContent"); setTimeout(() => { confete(); somFesta(); }, 250); }
   }
 
   document.querySelectorAll("[data-ir]").forEach(b => b.addEventListener("click", () => { if (b.dataset.ev) px(b.dataset.ev, true); ir(+b.dataset.ir); }));
@@ -419,6 +438,69 @@
   // ?tela=N abre direto numa tela (para prints dos criativos)
   const tq = new URLSearchParams(location.search).get("tela");
   if (tq) { if (tq === "6") document.querySelectorAll(".v").forEach((v, i) => { if (i < 3) v.classList.add("ok"); }); ir(+tq); }
+
+
+
+  // som da comemoracao: "pop" + sininhos, gerado no navegador (destravado no primeiro toque do quiz)
+  let AC = null;
+  const destrava = () => { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume(); } catch (e) {} };
+  ["click", "touchstart"].forEach(ev => document.addEventListener(ev, destrava, { passive: true }));
+  function somFesta() {
+    if (!AC) return;
+    try {
+      const t = AC.currentTime + .02, sai = AC.createGain(); sai.gain.value = .5; sai.connect(AC.destination);
+      // pop do lanca-confete
+      const n = AC.createBuffer(1, AC.sampleRate * .12, AC.sampleRate), dd = n.getChannelData(0);
+      for (let i = 0; i < dd.length; i++) dd[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / dd.length, 3);
+      const ns = AC.createBufferSource(), bp = AC.createBiquadFilter(), gp = AC.createGain();
+      ns.buffer = n; bp.type = "bandpass"; bp.frequency.value = 1400; bp.Q.value = .8; gp.gain.value = .9;
+      ns.connect(bp); bp.connect(gp); gp.connect(sai); ns.start(t);
+      // sininhos subindo (do, mi, sol, do) e um brilho no final
+      [1046.5, 1318.5, 1568, 2093, 2637].forEach((f, i) => {
+        const o = AC.createOscillator(), g = AC.createGain(), ti = t + .08 + i * .075;
+        o.type = i === 4 ? "sine" : "triangle"; o.frequency.value = f;
+        g.gain.setValueAtTime(0, ti); g.gain.linearRampToValueAtTime(.16, ti + .01); g.gain.exponentialRampToValueAtTime(.0008, ti + .9);
+        o.connect(g); g.connect(sai); o.start(ti); o.stop(ti + 1);
+      });
+    } catch (e) {}
+  }
+
+  // comemoracao ao terminar o quiz: confete e estrelinhas nas cores do nacimiento
+  function confete() {
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const c = document.createElement("canvas"), x = c.getContext("2d"), d = window.devicePixelRatio || 1;
+    c.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999";
+    document.body.appendChild(c);
+    const W = innerWidth, H = innerHeight; c.width = W * d; c.height = H * d; x.scale(d, d);
+    const cores = ["#e0b03a", "#c0392b", "#7a2e2e", "#2f6b3a", "#f3e8d2", "#2f5fa8", "#e4007c"];
+    const P = [];
+    for (let i = 0; i < 170; i++) {
+      const lado = i % 2 ? 1 : -1, a = (lado > 0 ? -1.05 : -2.1) + (Math.random() - .5) * .6, v = 15 + Math.random() * 12;
+      P.push({ x: lado > 0 ? -10 : W + 10, y: H * .72, vx: Math.cos(a) * v * (lado > 0 ? 1 : 1), vy: Math.sin(a) * v,
+        r: 4 + Math.random() * 5, c: cores[i % cores.length], rot: Math.random() * 6, vr: (Math.random() - .5) * .3,
+        e: Math.random() < .22, w: Math.random() * 10 });
+    }
+    for (let i = 0; i < 140; i++) P.push({ x: Math.random() * W, y: -20 - Math.random() * H * .45, vx: (Math.random() - .5) * 2, vy: 3 + Math.random() * 3,
+      r: 3 + Math.random() * 4, c: cores[i % cores.length], rot: Math.random() * 6, vr: (Math.random() - .5) * .25, e: Math.random() < .15, w: Math.random() * 10, chuva: 1 });
+    function estrela(px, py, r) {
+      x.beginPath();
+      for (let k = 0; k < 10; k++) { const rr = k % 2 ? r * .45 : r, an = k * Math.PI / 5 - Math.PI / 2; x.lineTo(px + Math.cos(an) * rr, py + Math.sin(an) * rr); }
+      x.closePath(); x.fill();
+    }
+    const t0 = performance.now();
+    (function q(t) {
+      const dt = t - t0; x.clearRect(0, 0, W, H);
+      P.forEach(p => {
+        if (p.chuva) { p.vy = Math.min(p.vy + .05, 5); p.vx = Math.sin(p.w) * 1.2; } else { p.vy += .28; p.vx *= .985; p.vy *= .985; } p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.w += .15;
+        x.save(); x.globalAlpha = Math.max(0, 1 - Math.max(0, dt - 3200) / 900); x.fillStyle = p.c;
+        x.translate(p.x + Math.sin(p.w) * 2, p.y); x.rotate(p.rot);
+        if (p.e) { x.fillStyle = "#e0b03a"; estrela(0, 0, p.r * 1.4); } else { x.scale(1, Math.abs(Math.cos(p.w))); x.fillRect(-p.r, -p.r * .6, p.r * 2, p.r * 1.2); }
+        x.restore();
+      });
+      if (dt < 4100) requestAnimationFrame(q); else c.remove();
+    })(t0);
+    if (navigator.vibrate) try { navigator.vibrate(30); } catch (e) {}
+  }
 
   function carrega() {
     const pct = document.getElementById("pct"), lis = [...document.querySelectorAll("#checks li")];

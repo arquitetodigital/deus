@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Mi Nacimiento a Crochet · más de 30 figuras listas para tejer</title>
-<meta name="description" content="Más de 30 figuras del nacimiento a crochet, vuelta a vuelta y a la misma escala. Con la Virgen de Guadalupe y 4 bonos." />
+<title>Colección Navidad a Crochet · +100 patrones en español</title>
+<meta name="description" content="103 patrones de crochet para tu Navidad mexicana: nacimiento con la Virgen de Guadalupe, adornos, casa, regalos y Reyes. En el celular o impresos. Pago único." />
 <link rel="icon" type="image/svg+xml" href="img/icono.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="img/icono-32.png" />
 <link rel="apple-touch-icon" href="img/icono-180.png" />
@@ -12,10 +12,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
 <script>
-  /* LP DIRETA (sem quiz) · mesma oferta, pixel e checkout da index.html */
+  /* LP B · Colección Navidad +100 · 2 planos.
+     ⚠️ BASICO: criar a oferta na Hotmart e colar o link aqui. PREÇOS: confirmar com o Marlon. */
   window.CFG = {
     PIXEL: "4415659575362588",
-    CHECKOUT: "https://pay.hotmart.com/F108801496C?off=5unabrol&checkoutMode=10",
+    CHECKOUT: {
+      completo: "https://pay.hotmart.com/F108801496C?off=5unabrol&checkoutMode=10",
+      basico:   "https://pay.hotmart.com/F108801496C?off=COLAR_OFERTA_BASICO&checkoutMode=10",
+    },
+    PRECIO: { completo: "MX$197", basico: "MX$97" },
   };
   if (CFG.PIXEL) {
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -153,236 +158,444 @@
     .oferta, .ancla, .dor .w, .garantia .w, #faq .w, #acceso .w { max-width:640px; margin-left:auto; margin-right:auto; }
   }
 </style>
+
+<style>
+  .grupo { background:#fff; border-radius:18px; padding:12px; margin:0 0 14px; box-shadow:0 6px 16px -10px rgba(60,35,10,.4); }
+  .grupo img { width:100%; border-radius:12px; aspect-ratio:4/3; object-fit:cover; margin-bottom:10px; }
+  .grupo h3 { font-size:20px; margin:2px 0 6px; color:var(--cafe); }
+  .grupo .num { display:inline-block; background:var(--vino); color:#fff; font:900 12px Nunito; padding:3px 10px; border-radius:999px; }
+  .chips { margin:0; line-height:1.9; }
+  .chips span { display:inline-block; background:#fff3d6; color:var(--cafe); font:700 12.5px Nunito; padding:1px 8px; border-radius:999px; margin:0 3px 3px 0; }
+  .noes { background:#fff6f4; border:1.5px solid #f1c7bd; border-radius:16px; padding:14px; margin-top:12px; }
+  .noes b { display:block; color:#b42318; margin-bottom:4px; }
+  .noes span { color:var(--gris); font-size:15px; }
+  .planes { display:grid; gap:22px; }
+  .plan { background:#fff; border:2px solid #e2d6c3; border-radius:22px; padding:20px 18px; }
+  .plan h3 { text-align:center; font-size:21px; margin:0 0 2px; }
+  .ok li.no { color:#a8a29e; text-decoration:line-through; }
+  .ok li.no::before { content:"✕"; color:#d6a5a0; }
+  .precio .v.chico { font-size:40px; color:var(--cafe); }
+  .btn2 { display:block; text-align:center; text-decoration:none; border-radius:14px; padding:15px 12px; margin-top:14px; background:#fff; color:var(--cafe); border:2px solid var(--cafe); font:900 16px Nunito; text-transform:uppercase; }
+  @media (min-width:900px) {
+    #patrones .grupo { display:grid; grid-template-columns:1fr 1.3fr; gap:20px; align-items:center; } #patrones .grupo img { margin:0; }
+    .planes { grid-template-columns:1.15fr .85fr; align-items:center; max-width:900px; margin:0 auto; }
+    .planes .oferta { max-width:none; }
+  }
+  .fixo { position:fixed; left:0; right:0; bottom:0; z-index:50; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(58,23,20,.96); box-shadow:0 -6px 18px rgba(0,0,0,.25); transition:transform .25s; }
+  .fixo .btn { margin:0; padding:14px 10px; font-size:16px; }
+  .fixo.some { transform:translateY(110%); }
+  body { padding-bottom:84px; }
+  @media (min-width:900px) { .fixo { display:none; } body { padding-bottom:0; } }
+  .filtro { display:grid; grid-template-columns:repeat(4,1fr); gap:5px; margin:0 -8px 12px; padding:8px; position:sticky; top:38px; z-index:5; background:var(--arena); border-radius:0 0 14px 14px; }
+  .filtro button { border:2px solid var(--cafe); background:#fff; color:var(--cafe); font:800 12.5px/1.15 Nunito; padding:7px 2px; border-radius:12px; }
+  .filtro button.on { background:var(--cafe); color:#fff; }
+  .pzs { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .pz { background:#fff8ec; border:1px solid #f0e0c4; border-radius:10px; padding:5px; text-align:center; display:flex; flex-direction:column; align-items:center; }
+  .pz img { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:7px; margin-bottom:4px; }
+  .pz b { font:800 12px/1.2 Nunito; color:var(--cafe); }
+  .pz i { font-style:normal; font-size:12px; margin-top:2px; letter-spacing:1px; }
+  .pz.fora { display:none; }
+  .leyenda { text-align:center; font-size:13px; color:var(--gris); margin:-6px 0 12px; }
+  .rentable .pill { margin-bottom:10px; }
+  .rentable .ok { text-align:left; max-width:520px; margin:14px auto; }
+  .fecho { background:var(--cafe); color:#fff; text-align:center; padding:44px 0; }
+  .fecho h2 { color:var(--oro); }
+  .fecho img { border-radius:16px; margin-bottom:18px; }
+  .fecho p { color:#f3e6d6; }
+  @media (min-width:900px) { .pzs { grid-template-columns:repeat(5,1fr); } .fecho .w { max-width:640px; } #patrones .grupo { grid-template-columns:1fr; } }
+  /* carrossel de 2 linhas (uma vai para a esquerda, outra para a direita) */
+  .pzs.carr { display:block; margin:0 -12px; overflow:hidden; }
+  .fila { overflow:hidden; padding:3px 0; -webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); }
+  .trilho { display:flex; gap:6px; width:max-content; animation:corre var(--dur,40s) linear infinite; }
+  .fila.dir .trilho { animation-direction:reverse; }
+  .trilho .pz { width:80px; flex:0 0 auto; padding:4px; }
+  .trilho .pz img { border-radius:6px; margin-bottom:3px; }
+  .trilho .pz b { font-size:10.5px; line-height:1.15; }
+  .trilho .pz i { font-size:10px; }
+  .trilho { gap:5px; }
+  .carr.pausa .trilho { animation-play-state:paused; }
+  @keyframes corre { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @media (prefers-reduced-motion:reduce) { .trilho { animation:none; } .fila { overflow-x:auto; } }
+  /* cabeçalho do grupo: foto grande (como na 1ª versão), centralizada, e o carrossel embaixo */
+  #patrones .grupo { text-align:center; }
+  #patrones .grupo > img { width:100%; aspect-ratio:4/3; object-fit:cover; object-position:center; margin:0 auto 10px; display:block; }
+  #patrones .grupo .num { display:inline-block; }
+  #patrones .grupo h3 { text-align:center; margin:6px 0 4px; }
+  #patrones .grupo .pzs { text-align:left; margin-top:8px; }
+  @media (min-width:900px) { #patrones .grupo { display:block; max-width:900px; margin-left:auto; margin-right:auto; } #patrones .grupo > img { max-width:640px; margin:0 auto 10px; } }
+  #patrones .grupo, .pzs.carr, .fila { min-width:0; max-width:100%; }
+  #patrones .grupo { overflow:hidden; }
+  @media (min-width:900px) { .trilho .pz { width:116px; } .trilho .pz b { font-size:12px; } .trilho .pz i { font-size:12px; } }
+  /* destaque grande para "+100 patrones de crochet" */
+  .hero h1 b { display:block; font-size:1.55em; line-height:1.02; letter-spacing:-.5px; margin-bottom:6px; text-shadow:0 2px 0 rgba(0,0,0,.18); }
+  .hero h1 b .n { display:inline-block; font-size:1.25em; color:#fff; background:var(--vino); padding:0 .18em; border-radius:.18em; margin-right:.08em; transform:rotate(-2deg); }
+  /* depoimentos em carrossel (antes dos planos) */
+  .deps { background:linear-gradient(#fbefdc,#f6e3c4); }
+  .deps h2 { margin-bottom:6px; }
+  .deps .sub { text-align:center; color:var(--gris); margin:0 0 16px; }
+  .dtrack { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 18px 10px; margin:0 -18px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+  .dtrack::-webkit-scrollbar { display:none; }
+  .dtrack img { flex:0 0 84%; width:84%; scroll-snap-align:center; border-radius:18px; box-shadow:0 10px 22px -14px rgba(60,35,10,.55); background:#fff; }
+  .dpts { display:flex; justify-content:center; gap:7px; margin:6px 0 16px; }
+  .dpts i { width:8px; height:8px; border-radius:50%; background:#d8bf95; transition:.2s; }
+  .dpts i.on { background:var(--vino); width:22px; border-radius:6px; }
+  .deps .forte { background:#fff; border:2px solid #edd39a; border-radius:18px; padding:16px 18px; text-align:center; }
+  .deps .forte b { color:var(--vino); }
+  @media (min-width:900px) { .deps .w { max-width:1040px; } .dtrack img { flex-basis:31%; width:31%; } }
+</style>
 </head>
 <body>
 
 <!-- 1 · FAIXA DE TOPO -->
-<div class="topo" id="topo">🎄 Teje tu nacimiento para esta Navidad</div>
+<div class="topo" id="topo">🎄 Teje tu Navidad mexicana a crochet</div>
 
 <!-- 2 · HERO -->
 <section class="hero">
   <div class="w">
-    <span class="pill">Mi Nacimiento a Crochet</span>
-    <h1><b>+30 figuras a crochet</b> listas para armar tu nacimiento antes de Nochebuena</h1>
-    <p class="sub">vuelta a vuelta, todas a la misma escala y con la Virgen de Guadalupe</p>
-    <img class="mock" src="img/cuadernos.webp" alt="Los 5 cuadernos de Mi Nacimiento a Crochet" />
-    <p class="txt">Toma el gancho hoy y arma, figura a figura, el nacimiento que tu familia va a poner cada Navidad.</p>
+    <span class="pill">Crochet en Casa · Colección Navidad</span>
+    <h1><b><span class="n">+100</span> patrones de crochet</b> para tu Navidad mexicana</h1>
+    <p class="sub">el nacimiento completo con la Virgen de Guadalupe, adornos para tu árbol y regalos para tejer antes de Reyes</p>
+    <img class="mock" src="img/hero-100.webp" alt="Colección Navidad de Crochet en Casa: cuadernos y celular" onerror="this.onerror=null;this.src='img/cuadernos.webp'" />
     <ul class="ok">
-      <li>Cada vuelta escrita entera, con los puntos que debes tener al final</li>
-      <li>Todas las figuras encajan: unos 12 cm de pie</li>
-      <li>La Virgen de Guadalupe incluida, con su manto de estrellas</li>
-      <li>Lista de estambres con los gramos de cada color</li>
-      <li>Pago único, sin suscripciones</li>
+      <li>103 patrones en español, vuelta a vuelta</li>
+      <li>Con los puntos contados al final de cada vuelta</li>
+      <li>Ábrelos en el celular o imprímelos</li>
+      <li>La Virgen de Guadalupe y Juan Diego incluidos</li>
+      <li>Para tu casa, para regalar o para vender</li>
+      <li>Pagas una sola vez, sin suscripciones</li>
     </ul>
-    <a class="btn ir-compra" href="#oferta">QUIERO MI NACIMIENTO A CROCHET</a>
+    <a class="btn ir-compra" href="#oferta">QUIERO MIS +100 PATRONES</a>
     <!-- 3 · ENTREGA -->
     <p class="entrega">📩 Recibes todo al momento, directo en tu correo</p>
   </div>
 </section>
 
-<!-- 4 · VITRINE -->
-<section class="arena">
+<!-- 4 · VITRINE: OS +100 POR GRUPO -->
+<section class="arena" id="patrones">
   <div class="w">
-    <h2>Mira las figuras que vas a tejer</h2>
-    <p class="desliza">desliza →</p>
-    <div class="strip fotos">
-      <figure><img src="img/fig-misterio.webp" alt="" loading="lazy" /><figcaption>El Misterio</figcaption></figure>
-      <figure><img src="img/fig-animales.webp" alt="" loading="lazy" /><figcaption>El portal y los animales</figcaption></figure>
-      <figure><img src="img/fig-reyes.webp" alt="" loading="lazy" /><figcaption>Los Reyes Magos</figcaption></figure>
-      <figure><img src="img/fig-pastores.webp" alt="" loading="lazy" /><figcaption>Pastores</figcaption></figure>
-      <figure><img src="img/fig-pueblo.webp" alt="" loading="lazy" /><figcaption>El pueblito</figcaption></figure>
-      <figure><img src="img/guadalupe.webp" alt="" loading="lazy" /><figcaption>La Virgen de Guadalupe</figcaption></figure>
+    <h2>Mira los 103 patrones, uno por uno</h2>
+    <p class="c" style="margin-top:-6px">Todo organizado en una sola colección. Elige qué quieres tejer:</p>
+    <div class="filtro" id="filtro">
+      <button data-f="" class="on">✨<br>Todos</button><button data-f="c">🏠<br>Casa</button><button data-f="r">🎁<br>Regalar</button><button data-f="v">💰<br>Vender</button>
     </div>
-    <p class="desliza" style="margin-top:14px">Y así son las páginas por dentro →</p>
+    <p class="leyenda">🏠 para tu casa · 🎁 para regalar · 💰 para vender</p>
+
+    <div class="grupo">
+      <img src="img/grupo-nacimiento.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fig-misterio.webp'" />
+      <div><span class="num">37 patrones</span><h3>El nacimiento mexicano</h3>
+      <div class="pzs"><div class="pz" data-o="cv"><img src="img/p2/maria.webp" alt="" loading="lazy" onerror="this.remove()" /><b>María</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p2/jose.webp" alt="" loading="lazy" onerror="this.remove()" /><b>José</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p2/nino-dios.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Niño Dios</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p2/pesebre.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pesebre</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/estrella.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Estrella</b><i>🏠</i></div><div class="pz" data-o="cv"><img src="img/p1/angel.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Ángel</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p2/portal.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Portal</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/buey.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Buey</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/mula.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Mula</b><i>🏠</i></div><div class="pz" data-o="crv"><img src="img/p1/borreguito.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Borreguito</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/burrito.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Burrito</b><i>🏠🎁💰</i></div><div class="pz" data-o="cr"><img src="img/p2/perrito.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Perrito</b><i>🏠🎁</i></div><div class="pz" data-o="c"><img src="img/p2/patitos-y-lago.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Patitos y lago</b><i>🏠</i></div><div class="pz" data-o="cv"><img src="img/p2/melchor.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Melchor</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/gaspar.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Gaspar</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/baltasar.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Baltasar</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p1/camello.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Camello</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/caballo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Caballo</b><i>🏠</i></div><div class="pz" data-o="cr"><img src="img/p1/elefante.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Elefante</b><i>🏠🎁</i></div><div class="pz" data-o="c"><img src="img/p2/regalos-de-los-reyes.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Regalos de los Reyes</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/pastor.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pastor</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/pastora.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pastora</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/aguadora.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Aguadora</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/nino-pastor.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Niño pastor</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/lenador.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Leñador</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/pozo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pozo</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/palmera.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Palmera</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p2/horno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Horno</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/fogata.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Fogata</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/canasta.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Canasta</b><i>🏠</i></div><div class="pz" data-o="crv"><img src="img/p2/virgen-de-guadalupe.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Virgen de Guadalupe</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p2/juan-diego.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Juan Diego</b><i>🏠💰</i></div><div class="pz" data-o="cr"><img src="img/p2/rosas.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Rosas</b><i>🏠🎁</i></div><div class="pz" data-o="cr"><img src="img/p2/nopal.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Nopal</b><i>🏠🎁</i></div><div class="pz" data-o="c"><img src="img/p1/gallo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Gallo</b><i>🏠</i></div><div class="pz" data-o="c"><img src="img/p1/guajolote.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Guajolote</b><i>🏠</i></div><div class="pz" data-o="crv"><img src="img/p2/pinata.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Piñata</b><i>🏠🎁💰</i></div></div></div>
+    </div>
+
+    <div class="grupo">
+      <img src="img/grupo-adornos.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/bono-1.webp'" />
+      <div><span class="num">30 patrones</span><h3>Adornos para tu árbol</h3>
+      <div class="pzs"><div class="pz" data-o="crv"><img src="img/p1/flor-de-nochebuena.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Flor de Nochebuena</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p1/esfera-navidena.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Esfera navideña</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/baston-de-dulce.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Bastón de dulce</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/campana.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Campana</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/arbolito.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Arbolito</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/gorrito-de-santa.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Gorrito de Santa</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p1/estrella-para-el-arbol.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Estrella para el árbol</b><i>🏠</i></div><div class="pz" data-o="crv"><img src="img/p1/botita.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Botita</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/angelito-colgante.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Angelito colgante</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/muneco-de-nieve.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Muñeco de nieve</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p1/copo-de-nieve.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Copo de nieve</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p1/copo-de-nieve-estrella.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Copo de nieve estrella</b><i>🏠💰</i></div><div class="pz" data-o="crv"><img src="img/p1/corazon-navideno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Corazón navideño</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/hombrecito-de-jengibre.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Hombrecito de jengibre</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p1/dulce-envuelto.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Dulce envuelto</b><i>🏠💰</i></div><div class="pz" data-o="cv"><img src="img/p2/miton.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Mitón</b><i>🏠💰</i></div><div class="pz" data-o="crv"><img src="img/p2/mini-sueter-navideno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Mini suéter navideño</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/reno-colgante.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Reno colgante</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/pinguino-colgante.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pingüino colgante</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/osito-con-bufanda.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Osito con bufanda</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/carita-de-santa.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Carita de Santa</b><i>🏠🎁💰</i></div><div class="pz" data-o="c"><img src="img/p2/pina-de-pino.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Piña de pino</b><i>🏠</i></div><div class="pz" data-o="crv"><img src="img/p2/pajarito-cardenal.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pajarito cardenal</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p1/cajita-de-regalo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Cajita de regalo</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p1/hoja-de-acebo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Hoja de acebo</b><i>🏠</i></div><div class="pz" data-o="crv"><img src="img/p1/gnomo-colgante.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Gnomo colgante</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p1/esfera-de-rayas.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Esfera de rayas</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p1/estrella-de-belen.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Estrella de Belén</b><i>🏠</i></div><div class="pz" data-o="cr"><img src="img/p2/luna-dormilona.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Luna dormilona</b><i>🏠🎁</i></div><div class="pz" data-o="cv"><img src="img/p2/mini-corona.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Mini corona</b><i>🏠💰</i></div></div></div>
+    </div>
+
+    <div class="grupo">
+      <img src="img/grupo-casa.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/bono-3.webp'" />
+      <div><span class="num">15 patrones</span><h3>Tu casa y tu mesa en Navidad</h3>
+      <div class="pzs"><div class="pz" data-o="crv"><img src="img/p2/posavasos-de-nochebuena.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Posavasos de Nochebuena</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/posavasos-de-arbolito.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Posavasos de arbolito</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/agarradera-navidena.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Agarradera navideña</b><i>🏠🎁💰</i></div><div class="pz" data-o="cv"><img src="img/p1/corona-para-la-puerta.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Corona para la puerta</b><i>🏠💰</i></div><div class="pz" data-o="c"><img src="img/p1/guirnalda-de-banderines.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Guirnalda de banderines</b><i>🏠</i></div><div class="pz" data-o="cv"><img src="img/p2/letras-navidad.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Letras NAVIDAD</b><i>🏠💰</i></div><div class="pz" data-o="crv"><img src="img/p2/nochebuena-en-maceta.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Nochebuena en maceta</b><i>🏠🎁💰</i></div><div class="pz" data-o="c"><img src="img/p1/centro-de-mesa-de-pinas.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Centro de mesa de piñas</b><i>🏠</i></div><div class="pz" data-o="cv"><img src="img/p2/servilletero-de-acebo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Servilletero de acebo</b><i>🏠💰</i></div><div class="pz" data-o="crv"><img src="img/p1/cubre-frasco-para-galletas.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Cubre-frasco para galletas</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/bota-grande-para-colgar.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Bota grande para colgar</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/arbolito-de-mesa.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Arbolito de mesa</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/calcetin-para-regalos.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Calcetín para regalos</b><i>🏠🎁💰</i></div><div class="pz" data-o="c"><img src="img/p1/cuadro-granny-de-nochebuena.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Cuadro granny de Nochebuena</b><i>🏠</i></div><div class="pz" data-o="cr"><img src="img/p1/cojin-de-santa.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Cojín de Santa</b><i>🏠🎁</i></div></div></div>
+    </div>
+
+    <div class="grupo">
+      <img src="img/grupo-regalos.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/bono-4.webp'" />
+      <div><span class="num">15 patrones</span><h3>Regalos para tejer antes de Reyes</h3>
+      <div class="pzs"><div class="pz" data-o="rv"><img src="img/p1/gorrito-con-pompon.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Gorrito con pompón</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p1/bufanda-sencilla.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Bufanda sencilla</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p1/diadema-de-reno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Diadema de reno</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p2/llavero-de-nochebuena.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Llavero de Nochebuena</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p2/llavero-de-santa.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Llavero de Santa</b><i>🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/santa-claus.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Santa Claus</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/mama-noel.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Mamá Noel</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/reno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Reno</b><i>🏠🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p2/muneco-de-nieve-de-pie.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Muñeco de nieve de pie</b><i>🏠🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p1/elfo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Elfo</b><i>🎁💰</i></div><div class="pz" data-o="crv"><img src="img/p1/gnomo-navideno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Gnomo navideño</b><i>🏠🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p2/pinguino-con-gorro.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Pingüino con gorro</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p2/osito-navideno.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Osito navideño</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p1/bolsita-para-regalo.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Bolsita para regalo</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p2/separador-de-libros-de-arbolito.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Separador de libros de arbolito</b><i>🎁💰</i></div></div></div>
+    </div>
+
+    <div class="grupo">
+      <img src="img/grupo-reyes.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/bono-2.webp'" />
+      <div><span class="num">6 patrones</span><h3>Reyes y Candelaria</h3>
+      <div class="pzs"><div class="pz" data-o="cr"><img src="img/p2/rosca-de-reyes.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Rosca de Reyes</b><i>🏠🎁</i></div><div class="pz" data-o="cr"><img src="img/p2/zapatito-para-los-reyes.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Zapatito para los Reyes</b><i>🏠🎁</i></div><div class="pz" data-o="c"><img src="img/p1/estrella-de-los-reyes.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Estrella de los Reyes</b><i>🏠</i></div><div class="pz" data-o="cv"><img src="img/p2/ropon-y-cobijita-del-nino-dios.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Ropón y cobijita del Niño Dios</b><i>🏠💰</i></div><div class="pz" data-o="rv"><img src="img/p2/tamal-de-la-candelaria.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Tamal de la Candelaria</b><i>🎁💰</i></div><div class="pz" data-o="rv"><img src="img/p2/taza-de-chocolate-caliente.webp" alt="" loading="lazy" onerror="this.remove()" /><b>Taza de chocolate caliente</b><i>🎁💰</i></div></div></div>
+    </div>
+
+    <p class="desliza" style="margin-top:18px">Y así son las páginas por dentro →</p>
     <div class="strip">
       <figure><img src="img/pag-maria-prepara.webp" alt="" loading="lazy" /><figcaption>Materiales y piezas</figcaption></figure>
       <figure><img src="img/pag-maria-vueltas.webp" alt="" loading="lazy" /><figcaption>Vuelta a vuelta</figcaption></figure>
       <figure><img src="img/pag-nino-cuna.webp" alt="" loading="lazy" /><figcaption>El Niño y su cuna</figcaption></figure>
-      <figure><img src="img/pag-portal.webp" alt="" loading="lazy" /><figcaption>El portal, pieza a pieza</figcaption></figure>
+      <figure><img src="img/pag-portal.webp" alt="" loading="lazy" /><figcaption>Pieza a pieza</figcaption></figure>
       <figure><img src="img/pag-escala.webp" alt="" loading="lazy" /><figcaption>Guía de escala</figcaption></figure>
       <figure><img src="img/pag-hilos.webp" alt="" loading="lazy" /><figcaption>Lista de estambres</figcaption></figure>
     </div>
+    <a class="btn ir-compra" href="#oferta">QUIERO MIS +100 PATRONES</a>
   </div>
 </section>
 
 <!-- 5 · 4 CARACTERÍSTICAS -->
 <section class="beige">
   <div class="w">
-    <h2>Cada figura del nacimiento viene con:</h2>
+    <h2>Cada patrón viene con:</h2>
     <div class="carac-grid">
     <div class="carac"><div class="ic">📝</div><div><h3>Vuelta a vuelta</h3><p>Cada vuelta escrita entera, sin adivinar.</p></div></div>
-    <div class="carac"><div class="ic">📏</div><div><h3>La misma escala</h3><p>Todas miden lo mismo y encajan juntas.</p></div></div>
-    <div class="carac"><div class="ic">✏️</div><div><h3>Puntos dibujados</h3><p>Cada punto explicado paso a paso, en español.</p></div></div>
-    <div class="carac"><div class="ic">🧶</div><div><h3>Estambre exacto</h3><p>Colores y gramos de cada figura.</p></div></div>
+    <div class="carac"><div class="ic">🔢</div><div><h3>Puntos contados</h3><p>Al final de cada vuelta sabes cuántos puntos debes tener.</p></div></div>
+    <div class="carac"><div class="ic">📱</div><div><h3>Celular o papel</h3><p>Ábrelo en el celular o imprímelo en hoja carta.</p></div></div>
+    <div class="carac"><div class="ic">🧶</div><div><h3>Estambre exacto</h3><p>Colores, gancho y medidas de cada pieza.</p></div></div>
     </div>
-    <a class="btn ir-compra" href="#oferta">QUIERO MI NACIMIENTO A CROCHET</a>
   </div>
 </section>
 
-<!-- 6 · BENEFÍCIOS -->
-<section class="blanco">
-  <div class="w">
-    <h2>Con tu nacimiento a crochet vas a…</h2>
-    <div class="beneficios">
-    <ul class="ok">
-      <li><b>Tener un nacimiento hecho por ti</b>, que vuelve a su sitio cada Navidad</li>
-      <li><b>Dejar que los niños lo toquen</b> y lo monten contigo, sin miedo a que se rompa</li>
-      <li><b>Acostar a tu Niño Dios en Nochebuena</b> en una cuna que tejiste tú</li>
-      <li><b>Avanzar a tu ritmo</b>, una figura pequeña en una o dos tardes</li>
-      <li><b>Regalar o vender</b> las figuras que tejas</li>
-    </ul>
-    <img src="img/teje.webp" alt="" loading="lazy" style="border-radius:16px" onerror="this.remove()" />
-    </div>
-    <a class="btn ir-compra" href="#oferta">QUIERO MI NACIMIENTO A CROCHET</a>
-  </div>
-</section>
-
-<!-- 7 · PERGUNTA DE DOR (sem contador: a oferta não acaba) -->
+<!-- 6 · DOR -->
 <section class="dor">
   <div class="w">
-    <h2>¿Cuántas Navidades más vas a decir «este año sí lo tejo»?</h2>
-    <p>Mirado entero, un nacimiento impone. Por eso aquí no empiezas por el nacimiento entero: empiezas por el Niño Jesús y su cuna, la figura más sencilla, y sigues figura a figura.</p>
-    <a class="btn ir-compra" href="#oferta">EMPEZAR MI NACIMIENTO HOY</a>
+    <h2>Se acabaron los patrones sacados de aquí y de allá</h2>
+    <p>Un video en un lado, un patrón en inglés en otro, figuras que no combinan de tamaño y vueltas que nunca te cuadran. Aquí tienes tu Navidad completa en un solo lugar, en español y con cada vuelta contada.</p>
+    <a class="btn ir-compra" href="#oferta">EMPEZAR A TEJER HOY</a>
   </div>
 </section>
 
-<!-- 8 · IDEAL PARA TI -->
+<!-- 6b · TÉJELO PARA… (objetivos) -->
 <section class="blanco">
   <div class="w">
-    <h2>Ideal para ti que quieres:</h2>
+    <h2>Téjelo para…</h2>
     <div class="ideal-grid">
-    <div class="ideal"><div class="ck">✓</div><div><b>Tu propio nacimiento</b><span>Uno hecho por tus manos, para poner cada año.</span></div></div>
-    <div class="ideal"><div class="ck">✓</div><div><b>Patrones que sí se entienden</b><span>Vuelta a vuelta, con el número de puntos al final.</span></div></div>
-    <div class="ideal"><div class="ck">✓</div><div><b>Figuras que encajan</b><span>Todas a la misma escala, sin que José quede más chico que el burrito.</span></div></div>
-    <div class="ideal"><div class="ck">✓</div><div><b>Un recuerdo para los niños</b><span>Un nacimiento blandito que pueden tocar.</span></div></div>
-    <div class="ideal"><div class="ck">✓</div><div><b>Tu Guadalupana a crochet</b><span>Para el nacimiento o para tu altar.</span></div></div>
-    <div class="ideal"><div class="ck">✓</div><div><b>Un ingreso extra</b><span>Figuras para regalar o vender en Navidad.</span></div></div>
+    <div class="ideal"><div class="ck">⭐</div><div><b>Tu nacimiento</b><span>El de toda la vida, con la Guadalupana, para poner cada diciembre.</span></div></div>
+    <div class="ideal"><div class="ck">🏠</div><div><b>Tu casa y tu mesa</b><span>El árbol, la puerta, la mesa de Nochebuena y la de Reyes.</span></div></div>
+    <div class="ideal"><div class="ck">🎁</div><div><b>Regalar</b><span>A tus hijos, nietos, comadres, la maestra y el intercambio.</span></div></div>
+    <div class="ideal"><div class="ck">💰</div><div><b>Vender</b><span>Piezas rápidas que la gente busca en diciembre.</span></div></div>
     </div>
   </div>
 </section>
 
-<!-- 9 · TUDO O QUE RECEBE -->
+<!-- 6c · NAVIDAD RENTABLE (renda extra, sem prometer ganho) -->
+<section class="dor rentable">
+  <div class="w">
+    <span class="pill">💰 Navidad rentable</span>
+    <h2>Tu Navidad también puede dejarte un dinerito extra</h2>
+    <p>En diciembre todos buscan un detalle hecho a mano: un llavero para el intercambio, una Nochebuena para la mesa, unos posavasos para la suegra, un nacimiento para la sala. Los patrones marcados con 💰 son piezas rápidas que puedes tejer y vender a tus vecinas, en el trabajo, en la escuela o en el bazar.</p>
+    <ul class="ok">
+      <li>Llaveros, adornos y posavasos: se tejen en una tarde</li>
+      <li>Nacimientos y Guadalupanas: piezas que la gente aparta con tiempo</li>
+      <li>Ropón del Niño Dios: lo buscan para vestirlo en la Candelaria</li>
+      <li>Plan de ventas con mensajes listos para WhatsApp (Bono 2)</li>
+      <li>Etiquetas y calculadora para saber cuánto cobrar (Bono 4)</li>
+    </ul>
+    <a class="btn ir-compra" href="#oferta">QUIERO MI NAVIDAD RENTABLE</a>
+  </div>
+</section>
+
+<!-- 7 · CÓMO FUNCIONA -->
+<section class="blanco">
+  <div class="w">
+    <h2>Cómo funciona</h2>
+    <div class="paso"><div class="ic">1</div><div><b>Elige tu patrón</b><span>Del nacimiento, del árbol, de tu casa o para regalar.</span></div></div>
+    <div class="paso"><div class="ic">2</div><div><b>Ábrelo en el celular o imprímelo</b><span>Como te sea más cómodo tejer.</span></div></div>
+    <div class="paso"><div class="ic">3</div><div><b>Separa tu estambre</b><span>Cada patrón dice colores, gancho y medidas.</span></div></div>
+    <div class="paso"><div class="ic">4</div><div><b>Teje vuelta a vuelta</b><span>Y cuenta tus puntos al final de cada vuelta.</span></div></div>
+  </div>
+</section>
+
+<!-- 8 · POR DÓNDE EMPEZAR -->
+<section class="beige">
+  <div class="w beneficios">
+    <div>
+      <h2>Tu plan hasta la Candelaria</h2>
+      <ul class="ok">
+        <li><b>Antes de Nochebuena:</b> el Misterio (María, José y el Niño) y unos adornos rápidos para el árbol</li>
+        <li><b>Entre Navidad y Reyes:</b> los regalos, el portal y los Reyes Magos</li>
+        <li><b>Hasta la Candelaria:</b> el ropón del Niño Dios, el pueblito y tu Guadalupana</li>
+        <li>Una pieza chica se teje en una tarde; las figuras del nacimiento, en una o dos</li>
+      </ul>
+    </div>
+    <img src="img/teje.webp" alt="" loading="lazy" style="border-radius:16px" onerror="this.remove()" />
+  </div>
+</section>
+
+<!-- 9 · IDEAL PARA TI / NO ES PARA TI -->
+<section class="blanco">
+  <div class="w">
+    <h2>Es para ti si quieres:</h2>
+    <div class="ideal-grid">
+    <div class="ideal"><div class="ck">✓</div><div><b>Tu propio nacimiento</b><span>Hecho por tus manos, para poner cada año.</span></div></div>
+    <div class="ideal"><div class="ck">✓</div><div><b>Decorar tu casa</b><span>Árbol, puerta y mesa con piezas tejidas por ti.</span></div></div>
+    <div class="ideal"><div class="ck">✓</div><div><b>Regalar algo hecho a mano</b><span>A tus hijos, nietos, comadres y vecinas.</span></div></div>
+    <div class="ideal"><div class="ck">✓</div><div><b>Patrones que sí se entienden</b><span>En español, vuelta a vuelta y con los puntos contados.</span></div></div>
+    <div class="ideal"><div class="ck">✓</div><div><b>Tu Guadalupana a crochet</b><span>Para el nacimiento o para tu altar.</span></div></div>
+    <div class="ideal"><div class="ck">✓</div><div><b>Un ingreso extra</b><span>Adornos y figuras para vender en temporada.</span></div></div>
+    </div>
+    <div class="noes">
+      <b>No es para ti si…</b>
+      <span>buscas figuras ya tejidas (son patrones digitales) o nunca has tomado un gancho y no quieres aprender los puntos básicos (la guía los explica, pero hay que practicar).</span>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · TUDO O QUE RECEBE -->
 <section class="beige">
   <div class="w">
     <h2>Todo lo que vas a recibir</h2>
     <div class="caja">
       <span class="tag">⚡ ACCESO INMEDIATO</span>
-      <h3>Todo pensado para tejerlo fácil</h3>
-      <p class="c" style="color:#f3e6d6;margin:0">Eliges la figura y empiezas hoy mismo.</p>
-      <img class="mock" src="img/oferta.webp" alt="Mi Nacimiento a Crochet" loading="lazy" onerror="this.remove()" />
+      <h3>Tu Navidad completa a crochet</h3>
+      <p class="c" style="color:#f3e6d6;margin:0">Eliges el patrón y empiezas hoy mismo.</p>
+      <img class="mock" src="img/oferta-100.webp" alt="Colección Navidad de Crochet en Casa" loading="lazy" onerror="this.onerror=null;this.src='img/oferta.webp'" />
       <ul class="ok">
-        <li><b>Más de 30 figuras del nacimiento a crochet</b></li>
-        <li>5 cuadernos en PDF para imprimir o ver en el celular</li>
-        <li>El Misterio: María, José, el Niño, la cuna, la estrella y el ángel</li>
-        <li>El portal y los animales: buey, mula, borreguitos, burrito y más</li>
-        <li>Los Reyes Magos con camello, caballo y elefante</li>
-        <li>Pastores y pueblito: pozo, palmera, horno, fogata</li>
+        <li><b>103 patrones de crochet en español</b></li>
+        <li>El nacimiento mexicano: 37 figuras a la misma escala</li>
         <li>La Virgen de Guadalupe y Juan Diego</li>
-        <li>Guía de inicio con los puntos dibujados</li>
-        <li>Guía de escala: todas las figuras encajan</li>
-        <li>Lista de estambres con los gramos de cada color</li>
-        <li>Plan para tenerlo montado en Nochebuena</li>
+        <li>30 adornos para tu árbol</li>
+        <li>15 piezas para tu casa y tu mesa</li>
+        <li>15 regalos para tejer antes de Reyes</li>
+        <li>Rosca, zapatito, ropón y más para Reyes y Candelaria</li>
+        <li>En PDF: ábrelos en el celular o imprímelos</li>
         <li>Pago único: es tuyo para siempre</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- 10 · BÔNUS -->
+<!-- 11 · BÔNUS -->
 <section class="blanco">
   <div class="w">
     <h2>¡Y no termina aquí!</h2>
-    <p class="c" style="font:800 20px Fraunces,serif;font-style:italic;margin-top:-4px">También te llevas 4 bonos de regalo:</p>
+    <p class="c" style="font:800 20px Fraunces,serif;font-style:italic;margin-top:-4px">En el plan completo te llevas 4 bonos de regalo:</p>
     <div class="bonos-grid">
-    <div class="bono"><img src="img/bono-1.webp" alt="Bono 1" loading="lazy" /><div><span class="n">BONO 1</span><h3>10 adornos navideños para tu árbol</h3><ul class="ok"><li>Flor de Nochebuena y esfera</li><li>Bastón, campana y arbolito</li><li>Gorrito de Santa y más</li></ul><span class="gratis">GRATIS</span></div></div>
-    <div class="bono"><img src="img/bono-2.webp" alt="Bono 2" loading="lazy" /><div><span class="n">BONO 2</span><h3>Ropón y cobijita para tu Niño Dios</h3><ul class="ok"><li>A la medida de tu Niño, mida lo que mida</li><li>Para Nochebuena y la Candelaria</li><li>Incluye un mini ropón</li></ul><span class="gratis">GRATIS</span></div></div>
+    <div class="bono"><img src="img/pag-plan.webp" alt="Bono 1" loading="lazy" /><div><span class="n">BONO 1</span><h3>Guía de inicio y lista de estambres</h3><ul class="ok"><li>Los puntos dibujados paso a paso</li><li>Por dónde empezar, del más fácil al nacimiento</li><li>Los gramos de cada color para comprar todo de una vez</li></ul><span class="gratis">GRATIS</span></div></div>
+    <div class="bono"><img src="img/bono-rentable.webp" alt="Bono 2" loading="lazy" /><div><span class="n">BONO 2</span><h3>Navidad rentable: tu plan de ventas</h3><ul class="ok"><li>Las 66 piezas que puedes vender, con foto</li><li>Calendario: posadas, Reyes y Candelaria</li><li>Mensajes listos para WhatsApp y Marketplace</li><li>Tu control de ganancias</li></ul><span class="gratis">GRATIS</span></div></div>
     <div class="bono"><img src="img/bono-3.webp" alt="Bono 3" loading="lazy" /><div><span class="n">BONO 3</span><h3>Fondo imprimible de Belén</h3><ul class="ok"><li>Cielo estrellado para poner detrás</li><li>Guía para montar tu nacimiento</li><li>Mapa de dónde va cada figura</li></ul><span class="gratis">GRATIS</span></div></div>
-    <div class="bono"><img src="img/bono-4.webp" alt="Bono 4" loading="lazy" /><div><span class="n">BONO 4</span><h3>Etiquetas, tarjetas y cuánto cobrar</h3><ul class="ok"><li>Etiquetas para tus figuras</li><li>Tarjetas para regalar</li><li>Calculadora de precio para vender</li></ul><span class="gratis">GRATIS</span></div></div>
+    <div class="bono"><img src="img/bono-4.webp" alt="Bono 4" loading="lazy" /><div><span class="n">BONO 4</span><h3>Para vender: etiquetas y cuánto cobrar</h3><ul class="ok"><li>Etiquetas para tus piezas</li><li>Tarjetas para regalar</li><li>Calculadora de precio</li></ul><span class="gratis">GRATIS</span></div></div>
     </div>
   </div>
 </section>
 
-<!-- 11 · OFERTA (oferta única: só existe um checkout) -->
+<!-- 11b · DEPOIMENTOS (reais, enviados pelo Marlon em 17/12) -->
+<section class="deps">
+  <div class="w">
+    <span class="pill">⭐⭐⭐⭐⭐ Lo que dicen nuestras clientas</span>
+    <h2>Ellas ya están tejiendo su Navidad</h2>
+    <p class="sub">Adornos para su árbol, para regalar y hasta para vender. Mira cómo les quedaron:</p>
+    <div class="dtrack" id="dtrack">
+      <img src="img/dep/dep1.webp" alt="Opinión de Carolina" loading="lazy" />
+      <img src="img/dep/dep2.webp" alt="Opinión de Marcela" loading="lazy" />
+      <img src="img/dep/dep3.webp" alt="Opinión de Valentina" loading="lazy" />
+      <img src="img/dep/dep4.webp" alt="Opinión de Sofía" loading="lazy" />
+      <img src="img/dep/dep5.webp" alt="Opinión de clienta" loading="lazy" />
+    </div>
+    <div class="dpts" id="dpts"></div>
+    <div class="forte">
+      <p style="margin:0 0 6px;font:800 19px/1.3 Fraunces,serif;color:var(--cafe)">No hace falta ser experta.</p>
+      <p style="margin:0">Cada patrón viene <b>vuelta a vuelta, con los puntos contados</b>, en español y con fotos. Si ellas lo lograron en su primera pieza, <b>tú también</b>. Y si no te gusta, tienes <b>7 días</b> para pedir tu dinero de vuelta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · PLANOS BÁSICO / COMPLETO -->
 <section class="arena" id="oferta">
   <div class="w">
-    <h2>Tu nacimiento completo</h2>
-    <div class="oferta">
-      <span class="sello">⭐ TODO INCLUIDO</span>
-      <h3>Mi Nacimiento a Crochet + 4 bonos</h3>
-      <ul class="ok">
-        <li>Más de 30 figuras, vuelta a vuelta</li>
-        <li>5 cuadernos + guía de inicio</li>
-        <li>La Virgen de Guadalupe y Juan Diego</li>
-        <li>Lista de estambres y plan hasta Nochebuena</li>
-        <li>Bono 1 · 10 adornos navideños</li>
-        <li>Bono 2 · Ropón y cobijita del Niño Dios</li>
-        <li>Bono 3 · Fondo imprimible de Belén</li>
-        <li>Bono 4 · Etiquetas, tarjetas y precios</li>
-      </ul>
-      <div class="precio"><div class="v">MX$197</div><small>Pago único · sin suscripciones · acceso inmediato</small></div>
-      <a class="btn ir-compra" href="#">QUIERO MI NACIMIENTO A CROCHET POR MX$197</a>
-      <div class="sellos"><span>🔒 Pago seguro</span><span>💳 Tarjeta u OXXO</span><span>📩 Acceso al momento</span></div>
+    <h2>Elige tu plan</h2>
+    <div class="planes">
+      <div class="oferta">
+        <span class="sello">⭐ RECOMENDADO</span>
+        <h3>Plan Completo · +100 patrones</h3>
+        <ul class="ok">
+          <li><b>Los 103 patrones de la Colección Navidad</b></li>
+          <li>El nacimiento con la Guadalupana (37)</li>
+          <li>30 adornos para tu árbol</li>
+          <li>15 piezas para tu casa y tu mesa</li>
+          <li>15 regalos para tejer antes de Reyes</li>
+          <li>6 de Reyes y Candelaria</li>
+          <li>Los 4 bonos de regalo</li>
+        </ul>
+        <div class="precio"><div class="v" data-precio="completo"></div><small>Pago único · sin suscripciones · acceso inmediato</small></div>
+        <a class="btn ir-compra" data-plan="completo" href="#">QUIERO MIS +100 PATRONES</a>
+        <div class="sellos"><span>🔒 Pago seguro</span><span>💳 Tarjeta u OXXO</span><span>📩 Acceso al momento</span></div>
+      </div>
+      <div class="plan basico">
+        <h3>Plan Básico</h3>
+        <p class="c" style="margin:0 0 8px;color:var(--gris)">Solo el nacimiento</p>
+        <ul class="ok">
+          <li>El nacimiento mexicano: 37 figuras</li>
+          <li>La Virgen de Guadalupe y Juan Diego</li>
+          <li class="no">Adornos, casa, regalos y Reyes</li>
+          <li class="no">Bonos 2, 3 y 4</li>
+        </ul>
+        <div class="precio"><div class="v chico" data-precio="basico"></div><small>Pago único</small></div>
+        <a class="btn2 ir-compra" data-plan="basico" href="#">QUIERO EL BÁSICO</a>
+      </div>
     </div>
-    <!-- 12 · ANCORAGEM -->
-    <p class="ancla" style="margin-top:26px">Cada figura te sale a menos de MX$7. Y con vender una sola, ya pagaste el nacimiento entero.</p>
+    <!-- 13 · ANCORAGEM -->
+    <p class="ancla" style="margin-top:26px">En el plan completo, cada patrón te sale a menos de MX$2. Y con vender unas cuantas piezas, ya lo recuperaste.</p>
   </div>
 </section>
 
-<!-- 13 · DEPOIMENTOS: oculto até ter depoimentos reais -->
+<!-- 14 · DEPOIMENTOS: foram para o bloco 11b, antes dos planos -->
 
-<!-- 14 · GARANTIA -->
+<!-- 15 · GARANTIA -->
 <section class="blanco garantia">
   <div class="w">
     <img src="img/selo-garantia.svg" alt="Garantía de 7 días" />
     <h2>Riesgo cero para ti</h2>
-    <p>Tienes 7 días de garantía. Abre los cuadernos, teje tu primera figura y, si no es lo que esperabas, te devolvemos todo tu dinero. Basta con un mensaje.</p>
+    <p>Tienes 7 días de garantía. Abre tus patrones, teje tu primera pieza y, si no es lo que esperabas, te devolvemos todo tu dinero. Basta con un mensaje.</p>
   </div>
 </section>
 
-<!-- 15 · COMO É O ACESSO -->
+<!-- 16 · PAGAR ES FÁCIL + ACESSO -->
 <section class="beige" id="acceso">
   <div class="w">
-    <h2>¿Cómo recibo mis patrones?</h2>
-    <div class="paso"><div class="ic">🛒</div><div><b>1. Haces tu compra</b><span>En la página segura de Hotmart, con tarjeta u OXXO.</span></div></div>
-    <div class="paso"><div class="ic">📩</div><div><b>2. Te llega un correo</b><span>Con tu acceso, en un minuto.</span></div></div>
-    <div class="paso"><div class="ic">📥</div><div><b>3. Descargas tus cuadernos</b><span>En el celular, la tableta o la compu.</span></div></div>
-    <div class="paso"><div class="ic">🧶</div><div><b>4. Empiezas a tejer</b><span>Hoy mismo, por el Niño Jesús y su cuna.</span></div></div>
+    <h2>Pagar es fácil</h2>
+    <div class="paso"><div class="ic">✉️</div><div><b>1. Escribe tu correo dos veces</b><span>Ahí te llegan tus patrones.</span></div></div>
+    <div class="paso"><div class="ic">👤</div><div><b>2. Tu nombre y tu celular</b><span>Para enviarte el acceso.</span></div></div>
+    <div class="paso"><div class="ic">💳</div><div><b>3. Elige cómo pagar</b><span>Con tarjeta, o en efectivo en OXXO con la ficha que te damos.</span></div></div>
+    <div class="paso"><div class="ic">📩</div><div><b>4. Recibe tu acceso</b><span>Con tarjeta, al momento. Con OXXO, cuando se confirma el pago.</span></div></div>
   </div>
 </section>
 
-<!-- 16 · FAQ -->
+<!-- 17 · FAQ -->
 <section class="blanco" id="faq">
   <div class="w">
     <h2>Preguntas frecuentes</h2>
-    <details><summary>¿Recibo figuras o patrones?</summary><p>Patrones digitales en PDF. No se envía nada por correo postal: tú tejes las figuras.</p></details>
-    <details><summary>¿Viene la Virgen de Guadalupe?</summary><p>Sí. La Guadalupana viene incluida, con su patrón vuelta a vuelta y a la misma escala que el resto de tu nacimiento.</p></details>
-    <details><summary>¿Qué nivel necesito?</summary><p>Saber hacer punto bajo, aumentos y disminuciones. La guía de inicio trae cada punto dibujado paso a paso.</p></details>
-    <details><summary>¿Me da tiempo antes de Navidad?</summary><p>Sí. Una figura pequeña se teje en una o dos tardes. Empieza por el Misterio y tendrás lo esencial para Nochebuena; el resto lo añades cuando quieras.</p></details>
-    <details><summary>¿Qué material necesito?</summary><p>Estambre de algodón, un gancho de 2,5 mm, relleno y ojos de seguridad o estambre negro para bordarlos. Cada figura indica colores y gramos.</p></details>
-    <details><summary>¿Puedo pagar en OXXO?</summary><p>Sí. Puedes pagar con tarjeta o en efectivo en OXXO. El acceso te llega cuando se confirma el pago.</p></details>
-    <details><summary>¿Es una suscripción?</summary><p>No. Pagas MX$197 una sola vez y el nacimiento es tuyo para siempre.</p></details>
-    <details><summary>¿Puedo vender las figuras que teja?</summary><p>Sí, las figuras que tú tejes son tuyas. Lo que no se puede es compartir o revender los patrones.</p></details>
+    <details><summary>¿Recibo figuras o patrones?</summary><p>Patrones digitales en PDF. No se envía nada por correo postal: tú tejes las piezas.</p></details>
+    <details><summary>¿Puedo verlos en el celular?</summary><p>Sí. Los abres en el celular, la tableta o la compu, y puedes descargarlos para tenerlos sin internet.</p></details>
+    <details><summary>¿Puedo imprimirlos?</summary><p>Sí. Están hechos en tamaño carta para imprimir en casa o en la papelería.</p></details>
+    <details><summary>¿Viene la Virgen de Guadalupe?</summary><p>Sí. La Guadalupana y Juan Diego vienen incluidos, a la misma escala que el resto de tu nacimiento.</p></details>
+    <details><summary>¿Qué nivel necesito?</summary><p>Saber hacer punto bajo, aumentos y disminuciones. La guía de inicio trae cada punto dibujado paso a paso y te dice por dónde empezar.</p></details>
+    <details><summary>¿Me da tiempo antes de Navidad?</summary><p>Sí. Los adornos chicos se tejen en una tarde. Empieza por el Misterio y unos adornos, y lo demás lo tejes hasta Reyes y la Candelaria.</p></details>
+    <details><summary>¿Qué material necesito?</summary><p>Estambre de algodón, un gancho de 2,5 mm, relleno y ojitos de seguridad o estambre negro para bordarlos. Cada patrón indica colores y medidas.</p></details>
+    <details><summary>¿Es una suscripción?</summary><p>No. Pagas una sola vez y los patrones son tuyos para siempre.</p></details>
+    <details><summary>¿Puedo vender lo que teja?</summary><p>Sí, las piezas que tú tejes son tuyas. Lo que no se puede es compartir o revender los patrones.</p></details>
     <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía: te devolvemos todo con un mensaje.</p></details>
-    <a class="btn ir-compra" href="#">QUIERO MI NACIMIENTO A CROCHET POR MX$197</a>
+    <a class="btn ir-compra" data-plan="completo" href="#">QUIERO MIS +100 PATRONES</a>
   </div>
 </section>
 
-<!-- 17 · RODAPÉ -->
+<!-- 17b · FECHAMENTO EMOCIONAL -->
+<section class="fecho">
+  <div class="w">
+    <img src="img/grupo-nacimiento.webp" alt="" loading="lazy" />
+    <h2>Esta Nochebuena, en tu sala, el nacimiento que tejiste tú</h2>
+    <p>Y cada diciembre, cuando lo saques de la caja, vas a acordarte de las tardes que pasaste tejiéndolo. Eso no se compra en ninguna tienda.</p>
+    <a class="btn ir-compra" href="#oferta">EMPEZAR MI NAVIDAD A CROCHET</a>
+  </div>
+</section>
+
+<!-- 18 · RODAPÉ -->
 <footer>
   Crochet en Casa · Colección Navidad · patrones digitales en español · imágenes ilustrativas<br />
   Este sitio no forma parte de Facebook ni de Meta Platforms, Inc. Tampoco está respaldado por Facebook de ninguna manera.<br />
   © Crochet en Casa. Todos los derechos reservados. Prohibida la reproducción o reventa de los patrones.
 </footer>
 
+<div class="fixo" id="fixo"><a class="btn ir-compra" href="#oferta">QUIERO MIS +100 PATRONES</a></div>
+
 <script>
-  // checkout com as UTMs do anúncio; botões do meio rolam até a oferta
+  // preços e checkouts vêm do CFG; botões do meio rolam até a oferta
+  document.querySelectorAll("[data-precio]").forEach(el => el.textContent = CFG.PRECIO[el.dataset.precio]);
   const qs = location.search.replace(/^\?/, "");
-  const ck = CFG.CHECKOUT + (qs ? (CFG.CHECKOUT.includes("?") ? "&" : "?") + qs : "");
+  const comUtm = u => u + (qs ? (u.includes("?") ? "&" : "?") + qs : "");
   document.querySelectorAll(".ir-compra").forEach(a => {
-    if (a.getAttribute("href") === "#") a.href = ck;
-    a.addEventListener("click", () => px(a.href.startsWith("http") ? "CliqueCheckout" : "CliqueOferta", true));
+    const plan = a.dataset.plan;
+    if (plan) {
+      a.href = comUtm(CFG.CHECKOUT[plan]);
+      if (plan === "completo" && !a.textContent.includes("MX$")) a.textContent += " POR " + CFG.PRECIO.completo;
+    }
+    // mesmo nome de evento da LP atual (CliqueCheckout); o plano vai como parâmetro
+    a.addEventListener("click", () => {
+      if (!plan) return px("CliqueOferta", true);   // botões que só rolam até os planos
+      if (window.fbq) fbq("trackCustom", "CliqueCheckout", { plano: plan });
+    });
   });
-  // carrosséis andam sozinhos; pausam quando a pessoa toca/arrasta
+  // carrossel anda sozinho; pausa quando a pessoa toca/arrasta
   document.querySelectorAll(".strip").forEach((el, i) => {
     let pausa = false, t;
     const parar = () => { pausa = true; clearTimeout(t); t = setTimeout(() => pausa = false, 6000); };
@@ -397,11 +610,54 @@
   });
   // faixa de topo conforme a data (sem escassez falsa)
   (function(){var d=new Date(),m=d.getMonth(),day=d.getDate(),t="";
-    if(m===11&&day<16)t="🎄 Faltan "+(16-day)+" días para poner el nacimiento (16 de diciembre)";
-    else if(m===11&&day===16)t="🎄 Hoy empiezan las posadas: hoy se pone el nacimiento";
-    else if(m===11&&day<24)t="🎄 Faltan "+(24-day)+" días para Nochebuena";
+    if(m===11&&day<24)t="🎄 Faltan "+(24-day)+" días para Nochebuena";
     else if(m===11&&day===24)t="🎄 Hoy es Nochebuena";
+    else if(m===11||(m===0&&day<6))t="👑 Teje tus regalos antes del Día de Reyes";
+    else if(m===0||(m===1&&day<=2))t="🕯️ Teje el ropón de tu Niño Dios para la Candelaria";
     if(t)document.getElementById("topo").textContent=t;})();
+  // galeria em carrossel: cada grupo vira 2 linhas que andam sozinhas em sentidos opostos
+  document.querySelectorAll(".pzs").forEach(g => {
+    const tiles = [...g.children]; if (tiles.length < 4) return;
+    const meio = Math.ceil(tiles.length / 2);
+    g.classList.add("carr"); g.innerHTML = "";
+    [tiles.slice(0, meio), tiles.slice(meio)].forEach((linha, i) => {
+      const fila = document.createElement("div"); fila.className = "fila" + (i ? " dir" : "");
+      const tr = document.createElement("div"); tr.className = "trilho";
+      const rep = Math.max(1, Math.ceil(8 / linha.length));
+      const seq = []; for (let k = 0; k < rep; k++) linha.forEach(t => seq.push(k ? t.cloneNode(true) : t));
+      seq.concat(seq.map(t => { const c = t.cloneNode(true); c.setAttribute("aria-hidden", "true"); return c; })).forEach(t => tr.appendChild(t));
+      tr.style.setProperty("--dur", (seq.length * 3.2) + "s");
+      fila.appendChild(tr); g.appendChild(fila);
+    });
+    const pausa = () => { g.classList.add("pausa"); clearTimeout(g._t); g._t = setTimeout(() => g.classList.remove("pausa"), 4000); };
+    ["touchstart", "mousedown"].forEach(ev => g.addEventListener(ev, pausa, { passive:true }));
+  });
+  // depoimentos: pontinhos + avanço automático (pausa quando a pessoa mexe)
+  (() => {
+    const tr = document.getElementById("dtrack"), pts = document.getElementById("dpts"); if (!tr) return;
+    const cards = [...tr.children]; cards.forEach(() => pts.appendChild(document.createElement("i")));
+    const atual = () => { const c = tr.scrollLeft + tr.clientWidth / 2; let k = 0, d = 1e9; cards.forEach((el, i) => { const m = Math.abs(el.offsetLeft + el.offsetWidth / 2 - c); if (m < d) { d = m; k = i; } }); return k; };
+    const marca = () => { const k = atual(); [...pts.children].forEach((p, i) => p.classList.toggle("on", i === k)); };
+    tr.addEventListener("scroll", () => requestAnimationFrame(marca), { passive:true }); marca();
+    let parado = 0; ["touchstart", "mousedown", "wheel"].forEach(ev => tr.addEventListener(ev, () => parado = Date.now(), { passive:true }));
+    setInterval(() => {
+      if (Date.now() - parado < 6000 || tr.getBoundingClientRect().bottom < 0 || tr.getBoundingClientRect().top > innerHeight) return;
+      const k = atual(), prox = cards[(k + 1) % cards.length], fim = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4;
+      tr.scrollTo({ left: fim ? 0 : prox.offsetLeft - (tr.clientWidth - prox.offsetWidth) / 2, behavior:"smooth" });
+    }, 3500);
+  })();
+  // filtro por objetivo (casa / regalar / vender)
+  document.querySelectorAll("#filtro button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll("#filtro button").forEach(x => x.classList.toggle("on", x === b));
+    const f = b.dataset.f;
+    document.querySelectorAll(".pz").forEach(z => z.classList.toggle("fora", !!f && !z.dataset.o.includes(f)));
+    px("Filtro_" + (f || "todos"), true);
+  }));
+  // botão fixo: some quando já há um botão (ou a oferta) na tela, para não ficar dois
+  (function(){var f=document.getElementById("fixo");if(!f||!("IntersectionObserver"in window))return;
+    var vis=new Set(),alvos=[document.getElementById("oferta")].concat([].slice.call(document.querySelectorAll("section .btn")));
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});f.classList.toggle("some",vis.size>0)});
+    alvos.forEach(function(a){a&&io.observe(a)});})();
 </script>
 <script src="https://utmmy.vercel.app/t.js" defer></script>
 </body>
